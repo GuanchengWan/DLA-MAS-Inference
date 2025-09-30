@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat type of psychologist would assert that a key motivation for people is the desire to spread their genetic material?\n\nChoose the correct answer from the following options:\n(A) cognitive\n(B) evolutionary\n(C) humanistic\n(D) psychodynamic",
+  "query_index": 308,
+  "timestamp": 1756839969.3928733,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat type of psychologist would assert that a key motivation for people is the desire to spread their genetic material?\n\nChoose the correct answer from the following options:\n(A) cognitive\n(B) evolutionary\n(C) humanistic\n(D) psychodynamic"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (B) evolutionary.\n\nEvolutionary psychologists focus on how psychological traits and behaviors have evolved over time to enhance reproductive success and the spread of genetic material. They often examine how natural selection has shaped human behavior and cognition in ways that promote survival and reproduction."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (B) evolutionary.\n\nEvolutionary psychologists focus on how psychological traits and behaviors have evolved over time to help humans survive and reproduce, which includes the idea that spreading genetic material is a fundamental motivation. This perspective is rooted in the principles of evolutionary theory applied to psychology."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (B) evolutionary.\n\nEvolutionary psychologists focus on how psychological traits and behaviors have evolved over time to enhance reproductive success and the spread of genetic material. They often examine how human behavior and cognition are shaped by natural selection pressures."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (B) evolutionary.\n\nEvolutionary psychologists focus on how psychological traits and behaviors have evolved over time as adaptations that enhance reproductive success. They often argue that certain motivations and behaviors can be traced back to evolutionary pressures that favored survival and reproduction in our ancestors. Therefore, an evolutionary psychologist would likely assert that the desire to spread genetic material is a key motivation for people."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (B) evolutionary.\n\nEvolutionary psychologists focus on how psychological traits and behaviors have evolved over time to help humans survive and reproduce. They often argue that certain motivations, such as the desire to spread genetic material, are fundamental to human behavior because they contribute to the survival of the species."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, all of them correctly identify the correct answer as (B) evolutionary. Each solution accurately explains why an evolutionary psychologist would assert that the desire to spread genetic material is a key motivation for people, based on the principles of evolutionary theory applied to psychology.\n\nTherefore, the final answer to the task is:\n\nThe correct answer is (B) evolutionary."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

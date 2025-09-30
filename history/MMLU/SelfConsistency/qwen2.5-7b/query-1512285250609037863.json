@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat type of joint is the elbow?\n\nChoose the correct answer from the following options:\n(A) Ball and socket joint.\n(B) Fused joint.\n(C) Synovial hinge joint.\n(D) Plain joint.",
+  "query_index": 410,
+  "timestamp": 1756840204.8380125,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat type of joint is the elbow?\n\nChoose the correct answer from the following options:\n(A) Ball and socket joint.\n(B) Fused joint.\n(C) Synovial hinge joint.\n(D) Plain joint."
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(C) Synovial hinge joint.\n\nThe elbow joint is a synovial hinge joint, which allows for flexion and extension movements similar to a door hinge."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(C) Synovial hinge joint.\n\nThe elbow joint is a synovial hinge joint, which allows for flexion and extension movements, similar to opening and closing a door."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(C) Synovial hinge joint.\n\nThe elbow joint is a synovial hinge joint, which allows for flexion and extension movements, similar to opening and closing a door."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(C) Synovial hinge joint.\n\nThe elbow joint is a synovial hinge joint, which allows for flexion and extension movements similar to a door hinge."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(C) Synovial hinge joint.\n\nThe elbow joint is a synovial hinge joint, which allows for flexion and extension movements similar to a door hinge."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, it is clear that all five solutions consistently identify the correct answer as (C) Synovial hinge joint. This joint type accurately describes the function and movement capabilities of the elbow, allowing for flexion and extension similar to a door hinge.\n\nTherefore, the final answer to the task is:\n\n(C) Synovial hinge joint."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

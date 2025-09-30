@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\n In Buddhism, what are ordained women known as?\n\nChoose the correct answer from the following options:\n(A) Bhikshus\n(B) Bhikshunis\n(C) The Sangha\n(D) Arhats",
+  "query_index": 480,
+  "timestamp": 1756840367.0337658,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\n In Buddhism, what are ordained women known as?\n\nChoose the correct answer from the following options:\n(A) Bhikshus\n(B) Bhikshunis\n(C) The Sangha\n(D) Arhats"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (B) Bhikshunis.\n\nIn Buddhism, ordained women are known as Bhikshunis. Bhikshu refers to ordained male monks, while the Sangha generally refers to the community of Buddhist monastics, which includes both Bhikshus and Bhikshunis. Arhats are advanced practitioners who have attained enlightenment, but not all Arhats are necessarily ordained monastics."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (B) Bhikshunis.\n\nIn Buddhism, ordained women are known as Bhikshunis. Bhikshu refers to ordained male monks, while the Sangha can include both male and female monastics, but it is not specific to women. Arhats are individuals who have achieved enlightenment, regardless of gender."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (B) Bhikshunis. In Buddhism, ordained women are known as Bhikshunis, which is the female equivalent of the male monastic order's title Bhikshu."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (B) Bhikshunis. In Buddhism, ordained women are known as Bhikshunis."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (B) Bhikshunis.\n\nIn Buddhism, ordained women are known as Bhikshunis. Bhikshu refers to male monastics, while Bhikshuni is the term for female monastics. The Sangha can refer to the community of monks and nuns, but specifically for ordained women, Bhikshuni is the accurate term. Arhats are individuals who have achieved enlightenment and are on the path to Nirvana, but this term does not specifically denote ordination status."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "The correct answer is (B) Bhikshunis. In Buddhism, ordained women are known as Bhikshunis. This term specifically denotes female monastics in the Buddhist tradition. While Bhikshu refers to male monastics, the Sangha can include both male and female monastics, and Arhats are individuals who have achieved enlightenment, regardless of their gender or ordination status. Therefore, the most precise and accurate term for ordained women in Buddhism is Bhikshunis."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

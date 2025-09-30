@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat is jus cogens?\n\nChoose the correct answer from the following options:\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n(B) They are rules of international law that are laid down in multilateral treaties with a wide participation\n(C) They are the decisions of the UN Security Council\n(D) They are the rules of international law on which the ICJ founds its decisions",
+  "query_index": 66,
+  "timestamp": 1756839422.5994046,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat is jus cogens?\n\nChoose the correct answer from the following options:\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n(B) They are rules of international law that are laid down in multilateral treaties with a wide participation\n(C) They are the decisions of the UN Security Council\n(D) They are the rules of international law on which the ICJ founds its decisions"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States.\n\nJus cogens refers to peremptory norms of international law that are considered universally binding and from which no derogation is permitted. These norms represent principles that are considered to be fundamental and essential for the international community as a whole, and they cannot be set aside or modified through treaty agreements or other means."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States.\n\nJus cogens refers to peremptory norms or principles of international law that are considered to be fundamental and universally binding, and which cannot be set aside or violated by any state. These norms are considered to be of the highest order and are recognized as being beyond the purview of state sovereignty."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n\nJus cogens refers to peremptory norms of international law that are considered to be fundamental and universally accepted principles that override other considerations, including treaty obligations. These norms cannot be set aside or suspended by any agreement or action, regardless of the consent of the states involved."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States.\n\nJus cogens refers to peremptory norms or principles of international law that are considered to be fundamental and essential, and which cannot be set aside or violated by any state. These norms are recognized as universally binding and not subject to derogation."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n\nJus cogens refers to peremptory norms or principles of international law that are considered to be fundamental and universally binding. These norms are considered to be of the highest order and cannot be violated or set aside by any state, even through treaty agreements. Examples include prohibitions against genocide, slavery, war crimes, and crimes against humanity."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, all of them correctly identify the definition of jus cogens as peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States. Therefore, the correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States.\n\nThis definition accurately captures the essence of jus cogens, which represents fundamental principles of international law that are universally binding and cannot be overridden or modified by individual states, even through treaty agreements."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

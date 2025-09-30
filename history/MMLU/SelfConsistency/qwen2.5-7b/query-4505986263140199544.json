@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhich of these horror films spawned the most sequels?\n\nChoose the correct answer from the following options:\n(A) Scream'\n(B) Jaws'\n(C) Halloween'\n(D) Friday the 13th'",
+  "query_index": 491,
+  "timestamp": 1756840390.4317787,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhich of these horror films spawned the most sequels?\n\nChoose the correct answer from the following options:\n(A) Scream'\n(B) Jaws'\n(C) Halloween'\n(D) Friday the 13th'"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (D) Friday the 13th'. The \"Friday the 13th\" film series has produced the most sequels among the options given. It started in 1980 and has continued to produce new entries over the years, making it one of the longest-running slasher film franchises."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The horror film that spawned the most sequels is:\n\n(D) Friday the 13th'\n\n\"Friday the 13th\" has a long and prolific franchise with numerous sequels, prequels, and spin-offs, making it one of the most successful horror franchises in terms of the number of sequels produced."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The horror film that spawned the most sequels is:\n\n(D) Friday the 13th'\n\nFriday the 13th has a long history of sequels, starting with the original film in 1980, and continuing through several more entries, making it one of the most prolific franchise series in horror cinema."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (D) Friday the 13th'. The \"Friday the 13th\" franchise has produced the most sequels among the options provided. It started in 1980 with the first film and has continued to produce new entries regularly over the years, making it one of the longest-running and most prolific horror franchises."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The horror film that spawned the most sequels is:\n\n(D) Friday the 13th'\n\n\"Friday the 13th\" has produced an extensive series with numerous sequels, making it one of the longest-running and most successful horror franchises in cinema history."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, all of them correctly identify the horror film that spawned the most sequels as (D) Friday the 13th'. Therefore, the final answer to the task is:\n\n(D) Friday the 13th'"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nTwo people who have been cohabitating decide to get married. The man asks the woman to agree that all of his property that he now owns will remain in his name if they ever get divorced. She agrees to that but demands a written document. However, they got married without having signed anything. Three months later, the husband leaves the wife for another woman. He sends her notice to vacate the home due to their prenuptial agreement. When she doesn't move, husband sues, asking for enforcement of the oral prenuptial contract. Will the court likely enforce the husband's claim?\n\nChoose the correct answer from the following options:\n(A) Yes, because the consideration for the contract was the marriage and the consummation of the marriage made the contract complete and enforceable.\n(B) Yes, because prenuptial agreements are given the benefit of the doubt when it comes to enforcement decisions.\n(C) No, because a contract in consideration of marriage must be in writing and the prenuptial was therefore not legal as long as it remained oral.\n(D) No, because husband did not live up to his promise to put the agreement in writing and therefore he was guilty of fraud.",
+  "query_index": 297,
+  "timestamp": 1756839956.449603,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nTwo people who have been cohabitating decide to get married. The man asks the woman to agree that all of his property that he now owns will remain in his name if they ever get divorced. She agrees to that but demands a written document. However, they got married without having signed anything. Three months later, the husband leaves the wife for another woman. He sends her notice to vacate the home due to their prenuptial agreement. When she doesn't move, husband sues, asking for enforcement of the oral prenuptial contract. Will the court likely enforce the husband's claim?\n\nChoose the correct answer from the following options:\n(A) Yes, because the consideration for the contract was the marriage and the consummation of the marriage made the contract complete and enforceable.\n(B) Yes, because prenuptial agreements are given the benefit of the doubt when it comes to enforcement decisions.\n(C) No, because a contract in consideration of marriage must be in writing and the prenuptial was therefore not legal as long as it remained oral.\n(D) No, because husband did not live up to his promise to put the agreement in writing and therefore he was guilty of fraud."
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (C) No, because a contract in consideration of marriage must be in writing and the prenuptial was therefore not legal as long as it remained oral.\n\nIn many jurisdictions, including the United States, contracts that are made in contemplation of marriage or in consideration of marriage must be in writing to be enforceable. This rule is often referred to as the \"Knox-Scott\" rule or the \"Statute of Frauds.\" Since the couple did not sign any written agreement, the oral agreement would not be enforceable in court. Therefore, the court is unlikely to enforce the husband's claim based on an oral prenuptial agreement."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (C) No, because a contract in consideration of marriage must be in writing and the prenuptial was therefore not legal as long as it remained oral.\n\nIn many jurisdictions, including the United States, contracts that involve the waiver or modification of rights in a marriage, such as prenuptial agreements, must be in writing to be enforceable. This is often referred to as the \"statute of frauds.\" Since the couple did not have a written agreement despite the woman's demand for one, the oral agreement would not be enforceable in court. Therefore, the court is unlikely to enforce the husband's claim based on an oral prenuptial agreement."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(C) No, because a contract in consideration of marriage must be in writing and the prenuptial was therefore not legal as long as it remained oral.\n\nAccording to the statute of frauds, certain types of contracts must be in writing to be enforceable, including those involving marriage. In many jurisdictions, agreements that affect property rights upon divorce or separation must be in writing to be valid. Since the couple did not have a written agreement, the court is unlikely to enforce the husband's claim."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (C) No, because a contract in consideration of marriage must be in writing and the prenuptial was therefore not legal as long as it remained oral.\n\nIn many jurisdictions, including the United States, contracts that involve the waiver or modification of rights upon divorce or separation, such as a prenuptial agreement, must be in writing to be enforceable. This is often referred to as the \"statute of frauds.\" Therefore, since the couple did not sign a written agreement, the oral agreement would not be enforceable in court."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(C) No, because a contract in consideration of marriage must be in writing and the prenuptial was therefore not legal as long as it remained oral.\n\nAccording to the Statute of Frauds, certain types of contracts must be in writing to be enforceable, including those involving marriage or the transfer of property rights upon divorce. In this case, since the agreement was intended to affect property rights in the event of a divorce, it needed to be in writing to be legally binding. Since no written document was provided, the court is unlikely to enforce the oral agreement."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, all of them correctly identify the same answer: (C) No, because a contract in consideration of marriage must be in writing and the prenuptial was therefore not legal as long as it remained oral.\n\nThis conclusion aligns with the U.S. statutory requirement known as the Statute of Frauds, which mandates that certain types of agreements, including those affecting property rights upon divorce, must be in writing to be enforceable. The fact that the couple did not formalize their agreement in writing, despite the woman's request for a written document, means that the oral agreement would not meet the legal requirements for enforceability.\n\nTherefore, the final answer to the multiple-choice question is:\n\n(C) No, because a contract in consideration of marriage must be in writing and the prenuptial was therefore not legal as long as it remained oral."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

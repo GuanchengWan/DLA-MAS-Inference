@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nThe positive square root of 200 is what percent larger than the positive square root of 121? Express your answer to the nearest whole number.\n\nChoose the correct answer from the following options:\n(A) 29\n(B) 14\n(C) 27\n(D) 11",
+  "query_index": 233,
+  "timestamp": 1756839842.0659838,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nThe positive square root of 200 is what percent larger than the positive square root of 121? Express your answer to the nearest whole number.\n\nChoose the correct answer from the following options:\n(A) 29\n(B) 14\n(C) 27\n(D) 11"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "To solve this problem, we need to find the positive square roots of 200 and 121, then determine how much larger the square root of 200 is compared to the square root of 121, expressed as a percentage.\n\nFirst, calculate the square roots:\n\n- The square root of 200: \\(\\sqrt{200} \\approx 14.142\\)\n- The square root of 121: \\(\\sqrt{121} = 11\\)\n\nNext, find the difference between these two values:\n\n\\[ \\text{Difference} = 14.142 - 11 = 3.142 \\]\n\nNow, express this difference as a percentage of the square root of 121:\n\n\\[ \\text{Percentage increase} = \\left( \\frac{3.142}{11} \\right) \\times 100 \\approx 28.56\\% \\]\n\nRounding to the nearest whole number gives us approximately 29%.\n\nTherefore, the correct answer is (A) 29."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "To solve this problem, we need to find the positive square roots of 200 and 121, then determine how much larger the square root of 200 is compared to the square root of 121, expressed as a percentage.\n\nFirst, let's calculate the square roots:\n\n- The square root of 200 can be approximated as follows: \\( \\sqrt{200} = \\sqrt{100 \\times 2} = 10\\sqrt{2} \\approx 10 \\times 1.414 = 14.14 \\).\n- The square root of 121 is exactly \\( \\sqrt{121} = 11 \\).\n\nNext, we find the difference between these two values:\n\n\\[ 14.14 - 11 = 3.14 \\]\n\nNow, we express this difference as a percentage of the square root of 121:\n\n\\[ \\frac{3.14}{11} \\times 100 \\approx 28.545 \\]\n\nRounding to the nearest whole number, we get 29%.\n\nTherefore, the positive square root of 200 is approximately 29% larger than the positive square root of 121.\n\nThe correct answer is (A) 29."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "To solve this problem, we need to find the positive square roots of 200 and 121, then determine how much larger the square root of 200 is compared to the square root of 121 in percentage terms.\n\nFirst, let's calculate the square roots:\n\n- The positive square root of 200 can be approximated as follows: \\( \\sqrt{200} = \\sqrt{100 \\times 2} = 10\\sqrt{2} \\approx 10 \\times 1.414 = 14.14 \\).\n- The positive square root of 121 is \\( \\sqrt{121} = 11 \\).\n\nNext, we need to find the difference between these two values:\n\\[ 14.14 - 11 = 3.14 \\]\n\nNow, to find out what percent larger the square root of 200 is compared to the square root of 121, we use the formula for percentage increase:\n\\[ \\text{Percentage Increase} = \\left( \\frac{\\text{Difference}}{\\text{Original Value}} \\right) \\times 100 \\]\nHere, the original value is the square root of 121, which is 11.\n\\[ \\text{Percentage Increase} = \\left( \\frac{3.14}{11} \\right) \\times 100 \\approx 28.55 \\]\n\nRounding 28.55 to the nearest whole number gives us 29.\n\nTherefore, the positive square root of 200 is approximately 29% larger than the positive square root of 121.\n\nThe correct answer is (A) 29."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "To solve this problem, we need to find the positive square roots of 200 and 121, then determine how much larger the square root of 200 is compared to the square root of 121, expressed as a percentage.\n\nFirst, calculate the square roots:\n\n- The square root of 121 is \\( \\sqrt{121} = 11 \\).\n- The square root of 200 can be approximated as follows: \\( \\sqrt{200} = \\sqrt{100 \\times 2} = 10\\sqrt{2} \\). Since \\( \\sqrt{2} \\approx 1.414 \\), we have \\( 10\\sqrt{2} \\approx 10 \\times 1.414 = 14.14 \\).\n\nNext, determine the difference between these two square roots:\n\n\\[ 14.14 - 11 = 3.14 \\]\n\nNow, express this difference as a percentage of the square root of 121 (which is 11):\n\n\\[ \\frac{3.14}{11} \\times 100 \\approx 28.545 \\]\n\nRounding 28.545 to the nearest whole number gives us 29.\n\nTherefore, the positive square root of 200 is approximately 29% larger than the positive square root of 121.\n\nThe correct answer is (A) 29."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "To solve this problem, we need to find the positive square roots of 200 and 121, then determine how much larger the square root of 200 is compared to the square root of 121, expressed as a percentage.\n\nFirst, let's find the square roots:\n\n- The square root of 200 can be approximated because \\(14^2 = 196\\) and \\(15^2 = 225\\). So, \\(\\sqrt{200}\\) is between 14 and 15. A more precise calculation gives \\(\\sqrt{200} \\approx 14.142\\).\n- The square root of 121 is exactly 11 because \\(11^2 = 121\\).\n\nNext, we calculate the difference between these square roots:\n\n\\[ \\sqrt{200} - \\sqrt{121} \\approx 14.142 - 11 = 3.142 \\]\n\nNow, we express this difference as a percentage of the square root of 121:\n\n\\[ \\frac{3.142}{11} \\times 100 \\approx 28.5636 \\]\n\nRounding to the nearest whole number, we get approximately 29%.\n\nTherefore, the positive square root of 200 is about 29% larger than the positive square root of 121.\n\nThe correct answer is (A) 29."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After reviewing all the provided solutions, they all follow a consistent approach to solving the problem, which involves calculating the square roots, finding the difference, and then expressing that difference as a percentage of the smaller square root. Each solution arrives at the same conclusion: the positive square root of 200 is approximately 29% larger than the positive square root of 121 when rounded to the nearest whole number.\n\nTherefore, the correct answer is:\n\n(A) 29"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

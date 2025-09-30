@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat is it called when a remainder in the grantor's heirs is invalid and becomes a reversion in the grantor?\n\nChoose the correct answer from the following options:\n(A) Rule in Shelley's Case\n(B) Related Doctrine of Merger\n(C) Contingent remainder\n(D) Doctrine of Worthier Title",
+  "query_index": 96,
+  "timestamp": 1756839504.8520145,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat is it called when a remainder in the grantor's heirs is invalid and becomes a reversion in the grantor?\n\nChoose the correct answer from the following options:\n(A) Rule in Shelley's Case\n(B) Related Doctrine of Merger\n(C) Contingent remainder\n(D) Doctrine of Worthier Title"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case addresses the issue where a remainder in the grantor's heirs is invalid and becomes a reversion in the grantor. This rule was established to prevent a situation where a grantor could retain an interest in property after transferring it, which could lead to uncertainty and conflict in property rights.\n\nOptions B, C, and D refer to different legal doctrines or concepts:\n\n- (B) Related Doctrine of Merger: This refers to a situation where a defeasible fee and a reversion merge into a single fee simple estate.\n- (C) Contingent remainder: This is a future interest that only comes into effect if a specified condition is met, but it does not describe the specific scenario where a remainder is invalid and reverts to the grantor.\n- (D) Doctrine of Worthier Title: This doctrine asserts that a grantee cannot take a title that is worthier than that of the grantor, often used in the context of determining the validity of conveyances.\n\nTherefore, the correct answer is (A) Rule in Shelley's Case."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case addresses the issue where a remainder interest in land would pass to a person who cannot take under the will or conveyance because they are not alive at the time of the grant. This results in the land reverting back to the grantor or their heirs. This rule was established to prevent the creation of a fee simple determinable or fee simple subject to a condition subsequent that could lead to a reversion in the grantor.\n\nThe other options do not specifically describe this legal principle:\n\n(B) The Doctrine of Merger refers to the situation where an estate and its reversion merge into one estate, typically when a life tenant dies and their interest merges with the remainder interest.\n(C) A contingent remainder is a future interest that only comes into effect if a certain event occurs, but there is no certainty that the event will happen.\n(D) The Doctrine of Worthier Title is a legal principle that prevents a grantee from taking a title that is less valuable than the grantor's title, which is not directly related to the scenario described in the question."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case addresses the issue where a remainder in the grantor's heirs is invalid and becomes a reversion in the grantor. This rule prevents remainders from passing to the heirs of the grantor if they are contingent on the happening of an event that cannot be known at the time of conveyance. Instead, it treats the interest as reverting to the grantor or their heirs if the remainder fails.\n\nOptions B, C, and D refer to different legal doctrines:\n- (B) Related Doctrine of Merger: This doctrine deals with the automatic merger of certain interests upon the happening of a specified event.\n- (C) Contingent remainder: This refers to a future interest that depends on the occurrence of a condition precedent.\n- (D) Doctrine of Worthier Title: This doctrine is related to the validity of grants and can affect the enforceability of a conveyance based on the title of the grantor.\n\nTherefore, the correct answer is (A) Rule in Shelley's Case."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case addresses the issue that arises when a remainder interest in property is invalid because it cannot be taken by anyone in the class of persons to whom the remainder is granted. When this happens, the estate instead reverts back to the grantor or their heirs. This rule was established to prevent perpetuities and avoid situations where an estate could theoretically last indefinitely without a definite end.\n\nThe other options do not fit the description given in the question:\n\n(B) Related Doctrine of Merger - This doctrine deals with the automatic transfer of a fee simple estate to another party upon the occurrence of certain conditions, but it does not specifically address the invalidity of a remainder becoming a reversion.\n\n(C) Contingent remainder - A contingent remainder is a future interest that only takes effect if a specified condition occurs. It does not describe what happens when a remainder is invalid.\n\n(D) Doctrine of Worthier Title - This doctrine is used to resolve disputes over the validity of a will or conveyance, ensuring that the title passed under the most valid instrument. It does not pertain to the invalidity of remainders turning into reversions."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case is a legal principle that addresses the issue of remainders in estates. Specifically, it deals with situations where a remainder interest in an estate is invalid because it cannot be effectively conveyed or because it conflicts with the terms of the grant. When this occurs, the interest reverts back to the grantor or their heirs, rather than passing to the next in line as a contingent remainder would.\n\nThe other options do not fit the description given in the question:\n\n(B) Related Doctrine of Merger - This doctrine is about the automatic transfer of property interests upon certain events, but it does not specifically address the invalidity of remainders leading to a reversion.\n\n(C) Contingent remainder - A contingent remainder is a future interest that depends on the occurrence of a specified event. It does not describe what happens when a remainder is invalid.\n\n(D) Doctrine of Worthier Title - This doctrine is related to the validity of conveyances and can affect the enforceability of a deed, but it does not specifically deal with the invalidity of remainders leading to a reversion.\n\nTherefore, the correct answer is (A) Rule in Shelley's Case."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing all the provided solutions, the correct answer remains consistent across all of them. The Rule in Shelley's Case indeed addresses the specific scenario where a remainder in the grantor's heirs is invalid and becomes a reversion in the grantor. This rule was established to prevent perpetuities and ensure clarity in property rights.\n\nTherefore, the final answer is:\n\n(A) Rule in Shelley's Case"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

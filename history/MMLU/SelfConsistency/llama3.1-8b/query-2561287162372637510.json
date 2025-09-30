@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat is it called when a remainder in the grantor's heirs is invalid and becomes a reversion in the grantor?\n\nChoose the correct answer from the following options:\n(A) Rule in Shelley's Case\n(B) Related Doctrine of Merger\n(C) Contingent remainder\n(D) Doctrine of Worthier Title",
+  "query_index": 96,
+  "timestamp": 1756832088.9492567,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat is it called when a remainder in the grantor's heirs is invalid and becomes a reversion in the grantor?\n\nChoose the correct answer from the following options:\n(A) Rule in Shelley's Case\n(B) Related Doctrine of Merger\n(C) Contingent remainder\n(D) Doctrine of Worthier Title"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case is a common law doctrine that states that if a grantor creates a remainder in their own heirs, it will be construed as a fee simple determinable in the grantor, rather than a remainder in the heirs. This means that if the remainder in the grantor's heirs is invalid, it will become a reversion in the grantor.\n\nFor example, if a grantor conveys a property to A for life, then to A's heirs, the Rule in Shelley's Case would convert the remainder in A's heirs to a reversion in the grantor, A."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(A) Rule in Shelley's Case\n\nThe Rule in Shelley's Case is a common law doctrine in property law that states that where a fee simple is granted to one person, with a remainder to another, and the first person also has a right to the remainder, the first person is deemed to have a fee simple absolute, and the remainder is void. This results in the grantor's heirs taking the entire property, effectively converting the remainder into a reversion in the grantor."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case is a legal doctrine that states when a remainder is contingent on the invalidity of a preceding interest, and that preceding interest fails, the remainder becomes a present interest in the grantor or their heirs, rather than lapsing. This is often referred to as a reversion in the grantor.\n\nHere's a simple example to illustrate this:\n\n1. John grants a life estate to his son, then a remainder to his son.\n2. However, the grant of the remainder is invalid due to some issue.\n3. According to the Rule in Shelley's Case, the remainder becomes a reversion in John, rather than lapsing.\n\nThe other options are not correct:\n\n(B) Related Doctrine of Merger: This doctrine states that when a present interest and a future interest in the same property become possessed by the same person, the future interest is extinguished.\n\n(C) Contingent remainder: A contingent remainder is a remainder that is subject to a condition or event that must occur before the interest can vest.\n\n(D) Doctrine of Worthier Title: This doctrine states that when two or more estates in the same property are in conflict, the estate with the \"worthier\" title (i.e., the one with the better claim) prevails."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case is a common law doctrine that states when a grantor conveys land to someone with a remainder in the grantor or the grantor's heirs, the remainder is actually a fee simple. If the remainder in the grantor's heirs is invalid, it becomes a reversion in the grantor. This rule is used to determine the nature of the estate created by a deed.\n\nFor example, if a grantor conveys land to X with a remainder to the grantor's heirs, and X conveys the land to Y, the Rule in Shelley's Case would apply, and the remainder in the grantor's heirs would become a reversion in the grantor, which would then merge with the grantor's estate.\n\nThe other options are not correct:\n\n(B) Related Doctrine of Merger: This doctrine states that when two estates in the same property merge, the smaller estate is extinguished. However, it is not related to the Rule in Shelley's Case.\n\n(C) Contingent remainder: A contingent remainder is a remainder that is subject to a condition or event that must occur before it can take effect. However, it is not related to the Rule in Shelley's Case.\n\n(D) Doctrine of Worthier Title: This doctrine states that when two or more estates in the same property exist, the estate with the \"worthier title\" (i.e., the one with the better claim) prevails. However, it is not related to the Rule in Shelley's Case."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case is a common law doctrine that states that where a fee simple is granted to one person, with a remainder to another, and that remainder is void or fails, the grantee (Shelley) takes the entire fee simple, rather than the reversion going back to the original grantor. This rule prevents a reversion from arising when a remainder is invalid or fails.\n\nHere's an example: John grants a fee simple to his son, with a remainder to his grandson. If the grandson dies without an heir, the son (Shelley) takes the entire fee simple, rather than the reversion going back to John.\n\nThe other options are not correct:\n\n(B) Related Doctrine of Merger refers to the doctrine that when a fee simple and a lesser estate (such as a life estate) exist in the same person, the lesser estate is automatically merged with the fee simple, and the person takes the entire fee simple.\n\n(C) Contingent remainder refers to a remainder that is subject to a condition precedent, which must be satisfied before the remainder can vest.\n\n(D) Doctrine of Worthier Title refers to the doctrine that when two or more estates exist in the same person, and one of them is a fee simple, the fee simple will prevail over the other estates, even if the other estates are more specific or limited."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "Based on the provided solutions, the correct answer is:\n\n(A) Rule in Shelley's Case.\n\nThe Rule in Shelley's Case is a common law doctrine that states that when a grantor creates a remainder in their own heirs, it will be construed as a fee simple determinable in the grantor, rather than a remainder in the heirs. This means that if the remainder in the grantor's heirs is invalid, it will become a reversion in the grantor.\n\nThe other options are not correct:\n\n(B) Related Doctrine of Merger refers to the doctrine that when a present interest and a future interest in the same property become possessed by the same person, the future interest is extinguished.\n\n(C) Contingent remainder refers to a remainder that is subject to a condition or event that must occur before the interest can vest.\n\n(D) Doctrine of Worthier Title refers to the doctrine that when two or more estates in the same property are in conflict, the estate with the \"worthier\" title (i.e., the one with the better claim) prevails.\n\nThe Rule in Shelley's Case is the only doctrine that directly addresses the scenario described in the task, where a remainder in the grantor's heirs is invalid and becomes a reversion in the grantor."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

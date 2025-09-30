@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\n With which branch of Islam are the Isma'ilis are associated?\n\nChoose the correct answer from the following options:\n(A) The Sunni\n(B) The Shi'a\n(C) The Sufi\n(D) The Ahmadiyya",
+  "query_index": 188,
+  "timestamp": 1756839703.6911392,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\n With which branch of Islam are the Isma'ilis are associated?\n\nChoose the correct answer from the following options:\n(A) The Sunni\n(B) The Shi'a\n(C) The Sufi\n(D) The Ahmadiyya"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (B) The Shi'a.\n\nThe Isma'ilis are a branch of Shi'a Islam. They believe in the Imamate, the leadership of the community by the descendants of Ali, the son-in-law and cousin of the Islamic prophet Muhammad. The Isma'ili line of Imams diverges from that followed by the Twelver Shi'a, who recognize the 12th Imam as the last Imam."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (B) The Shi'a.\n\nThe Isma'ilis are a branch of Shi'a Islam. They believe in Imamate, the leadership of the imams, and specifically follow the line of imams descended from Isma'il, the elder son of Imam Ja'far al-Sadiq, whom they consider to be the true successor to Muhammad."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (B) The Shi'a.\n\nThe Isma'ilis are a branch of Shi'a Islam. They believe in the Imamate, the spiritual and political leadership of the descendants of Ali, the son-in-law and cousin of the Islamic prophet Muhammad. The Isma'ili line of Imams diverges from that followed by the Twelver Shi'a, who recognize the 12th Imam as the Mahdi, who has not yet returned."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (B) The Shi'a.\n\nThe Isma'ilis are a branch of Shi'a Islam. They believe in the Imamate, the spiritual and political leadership of the descendants of Imam Ali, who they consider to be the first Imam. The Isma'ili line of Imams diverged from the mainline Twelver Shi'a after the death of the fifth Imam, Isma'il ibn Jafar, hence the name \"Isma'ilis.\""
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (B) The Shi'a.\n\nThe Isma'ilis are a branch of Shi'a Islam. They believe in the Imamate, the spiritual and political leadership of the descendants of Imam Ali, who they consider to be the rightful successors to the Islamic prophet Muhammad. The Isma'ili line of Imams diverged from the mainstream Twelver Shi'a line after the death of Imam Ja'far al-Sadiq, with the Isma'ilis recognizing Isma'il ibn Jafar as the true Imam after his father Ja'far al-Sadiq."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, all of them correctly identify that the Isma'ilis are associated with the Shi'a branch of Islam. Therefore, the final answer to the task is:\n\n(B) The Shi'a\n\nThis answer is consistent across all solutions, with each providing a clear explanation of the Isma'ilis' belief in Imamate and their specific lineage within Shi'a Islam."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

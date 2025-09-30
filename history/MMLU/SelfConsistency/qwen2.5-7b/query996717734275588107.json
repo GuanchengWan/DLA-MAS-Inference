@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhich of these college football programs has produced the most Heisman Trophy winners?\n\nChoose the correct answer from the following options:\n(A) Notre Dame\n(B) USC\n(C) Oklahoma\n(D) Michigan",
+  "query_index": 494,
+  "timestamp": 1756840402.2704916,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhich of these college football programs has produced the most Heisman Trophy winners?\n\nChoose the correct answer from the following options:\n(A) Notre Dame\n(B) USC\n(C) Oklahoma\n(D) Michigan"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (C) Oklahoma. Oklahoma has produced the most Heisman Trophy winners with five, followed closely by USC with four. Notable winners from Oklahoma include Barry Sanders, Billy Vessels, Jason White, Sam Bradford, and Baker Mayfield."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (C) Oklahoma. Oklahoma has produced the most Heisman Trophy winners with five, followed closely by USC with four. Notable winners from Oklahoma include Barry Sanders, Jason White, Sam Bradford, Baker Mayfield, and Kyler Murray. Notre Dame and Michigan have each had one Heisman Trophy winner, so they are not the correct answers in this case."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (C) Oklahoma. Oklahoma has produced the most Heisman Trophy winners with three: Billy Vessels in 1950, Gino Gradella in 1954, and Jason White in 2003."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (C) Oklahoma. Oklahoma has produced the most Heisman Trophy winners with five, followed closely by USC with four. Notable Heisman winners from Oklahoma include Barry Sanders, Jason White, Sam Bradford, Baker Mayfield, and Kyler Murray."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (C) Oklahoma. Oklahoma has produced the most Heisman Trophy winners with three: Billy Vessels in 1950, Billy Sims in 1978, and Sam Bradford in 2009. While other schools like USC and Notre Dame have also had successful football programs and notable players, none have produced as many Heisman Trophy winners as Oklahoma."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, the most accurate and comprehensive answer is:\n\n**Solution 4**: The correct answer is (C) Oklahoma. Oklahoma has produced the most Heisman Trophy winners with five, followed closely by USC with four. Notable Heisman winners from Oklahoma include Barry Sanders, Jason White, Sam Bradford, Baker Mayfield, and Kyler Murray.\n\nThis solution correctly states that Oklahoma has produced five Heisman Trophy winners, which is the highest number among the given options. It also provides a list of notable winners from Oklahoma, including Barry Sanders, Jason White, Sam Bradford, Baker Mayfield, and Kyler Murray, which aligns with the information provided in Solution 1 and Solution 2. Solution 3 and Solution 5 both incorrectly state that Oklahoma has only produced three Heisman Trophy winners, which is inaccurate based on the current record. Therefore, Solution 4 is the most accurate and complete answer to the question."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

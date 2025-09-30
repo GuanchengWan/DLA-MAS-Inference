@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat are self-executing treaties?\n\nChoose the correct answer from the following options:\n(A) Self-executing treaties are adopted only by the executive\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n(C) Self-executing rely on implementing measures stipulated in the treaty Itself\n(D) Self-executing treaties follow the doctrine of transformation",
+  "query_index": 260,
+  "timestamp": 1756832480.5582855,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat are self-executing treaties?\n\nChoose the correct answer from the following options:\n(A) Self-executing treaties are adopted only by the executive\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n(C) Self-executing rely on implementing measures stipulated in the treaty Itself\n(D) Self-executing treaties follow the doctrine of transformation"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are those that are clear and precise enough to be directly applicable and enforceable in the domestic legal system of a state without the need for further implementing legislation or measures."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are international agreements that are directly enforceable within a country's legal system without the need for further implementing legislation or regulations. They are typically clear and precise, leaving no room for interpretation, and can be applied directly by the courts or other government agencies."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are those that are clear and precise in their terms, requiring no further implementing measures by the government to take effect. They are directly enforceable by courts and do not require additional legislation to be implemented."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are those that automatically become a part of a country's domestic law without the need for further implementing legislation or measures. They are clear and precise enough to be directly enforceable by courts and other authorities, without the need for additional steps or regulations."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are international agreements that are directly enforceable by the courts of a country without the need for further legislative action or implementing measures. They are typically clear and precise in their language, leaving no room for ambiguity or interpretation. Examples of self-executing treaties include those that establish basic human rights or provide for the protection of certain individuals or groups.\n\nThe other options are incorrect:\n\n(A) Self-executing treaties are not adopted only by the executive. While the executive branch may play a role in negotiating and ratifying treaties, self-executing treaties are enforceable by the courts and do not require further implementing measures, which is a legislative function.\n\n(C) Self-executing treaties do not rely on implementing measures stipulated in the treaty itself. In fact, the defining characteristic of self-executing treaties is that they do not require implementing measures to be effective.\n\n(D) Self-executing treaties do not follow the doctrine of transformation. The doctrine of transformation is a principle of international law that holds that treaties are not self-executing and require implementing legislation to be effective."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nThis answer is consistent across all the solutions provided, and it accurately describes the definition of self-executing treaties. Self-executing treaties are those that are clear and precise enough to be directly applicable and enforceable in the domestic legal system of a state without the need for further implementing legislation or measures."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

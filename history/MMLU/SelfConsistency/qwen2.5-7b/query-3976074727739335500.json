@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nThe major concentrations of proprioceptive receptors providing information about position of the TMJ are located in\n\nChoose the correct answer from the following options:\n(A) the capsule and ligaments of the TMJ and the medial pterygoid muscle.\n(B) the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\n(C) the articular disc of the TMJ and the medial pterygoid muscle.\n(D) the articular disc of the TMJ and the lateral pterygoid muscle.",
+  "query_index": 152,
+  "timestamp": 1756839621.9492133,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nThe major concentrations of proprioceptive receptors providing information about position of the TMJ are located in\n\nChoose the correct answer from the following options:\n(A) the capsule and ligaments of the TMJ and the medial pterygoid muscle.\n(B) the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\n(C) the articular disc of the TMJ and the medial pterygoid muscle.\n(D) the articular disc of the TMJ and the lateral pterygoid muscle."
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(B) the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\n\nProprioceptive receptors that provide information about the position and movement of the temporomandibular joint (TMJ) are primarily found in the capsule and ligaments surrounding the joint, as well as in the lateral pterygoid muscle, which plays a significant role in mandibular movements."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(B) the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\n\nProprioceptive receptors, such as Golgi tendon organs and muscle spindles, are primarily found in the capsule and ligaments of the temporomandibular joint (TMJ) and in the lateral pterygoid muscle. These receptors provide crucial information about the position and movement of the jaw. The articular disc of the TMJ contains other types of receptors but not primarily proprioceptive ones."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(B) the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\n\nProprioceptive receptors, which provide information about the position and movement of the temporomandibular joint (TMJ), are primarily found in the capsule and ligaments surrounding the TMJ. Additionally, these receptors are present in the lateral pterygoid muscle, which plays a significant role in jaw movements. The medial pterygoid muscle, while important for jaw function, does not contain as many proprioceptive receptors compared to the lateral pterygoid muscle in this context."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(B) the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\n\nProprioceptive receptors that provide information about the position and movement of the temporomandibular joint (TMJ) are primarily found in the capsule and ligaments surrounding the joint, as well as within the lateral pterygoid muscle. These receptors help in detecting the position and movement of the mandible relative to the skull."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(B) the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\n\nProprioceptive receptors that provide information about the position and movement of the temporomandibular joint (TMJ) are primarily found in the capsule and ligaments surrounding the joint, as well as in the lateral pterygoid muscle, which plays a significant role in mandibular movements."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, they all correctly identify the same answer: \n\n(B) the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\n\nThis answer is consistent across all solutions, indicating that it is the correct choice based on the information provided. Therefore, the final answer to the task is:\n\n(B) the capsule and ligaments of the TMJ and the lateral pterygoid muscle.\n\nThis selection accurately reflects that proprioceptive receptors, which are crucial for providing information about the position and movement of the temporomandibular joint (TMJ), are indeed primarily found in the capsule and ligaments surrounding the joint, as well as in the lateral pterygoid muscle."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

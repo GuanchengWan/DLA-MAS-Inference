@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nGlaucoma refers to the condition in which\n\nChoose the correct answer from the following options:\n(A) Fluid pressure in the eye is above normal\n(B) Inner and outer layers of the retina separate\n(C) The lens becomes cloudy and opaque\n(D) The central part of the retina no longer functions",
+  "query_index": 450,
+  "timestamp": 1756840303.172057,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nGlaucoma refers to the condition in which\n\nChoose the correct answer from the following options:\n(A) Fluid pressure in the eye is above normal\n(B) Inner and outer layers of the retina separate\n(C) The lens becomes cloudy and opaque\n(D) The central part of the retina no longer functions"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (A) Fluid pressure in the eye is above normal.\n\nGlaucoma is a group of eye conditions that damage the optic nerve, often due to elevated intraocular pressure (IOP). This increased pressure occurs when the fluid (aqueous humor) in the eye does not drain properly, leading to potential vision loss if not treated."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(A) Fluid pressure in the eye is above normal\n\nGlaucoma is characterized by increased fluid pressure within the eye, which can damage the optic nerve and lead to vision loss if not treated."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(A) Fluid pressure in the eye is above normal\n\nGlaucoma is characterized by increased fluid pressure within the eye, which can damage the optic nerve and lead to vision loss if not treated."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(A) Fluid pressure in the eye is above normal\n\nGlaucoma is characterized by increased fluid pressure within the eye, which can damage the optic nerve and lead to vision loss if not treated."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(A) Fluid pressure in the eye is above normal\n\nGlaucoma is characterized by increased fluid pressure within the eye, which can damage the optic nerve and lead to vision loss if not treated."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the task and the provided solutions, the correct answer to the multiple-choice question is indeed:\n\n(A) Fluid pressure in the eye is above normal\n\nThis answer accurately describes the primary characteristic of glaucoma, which involves increased intraocular pressure due to improper drainage of aqueous humor. This elevated pressure can lead to optic nerve damage and potentially cause vision loss."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

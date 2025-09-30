@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhich is true with regard to voyeurs?\n\nChoose the correct answer from the following options:\n(A) They are generally middle-aged.\n(B) They are usually dangerous.\n(C) They typically want to view friends' sexual behaviours.\n(D) They typically want to observe strangers' activities.",
+  "query_index": 120,
+  "timestamp": 1756832138.9671652,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhich is true with regard to voyeurs?\n\nChoose the correct answer from the following options:\n(A) They are generally middle-aged.\n(B) They are usually dangerous.\n(C) They typically want to view friends' sexual behaviours.\n(D) They typically want to observe strangers' activities."
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (D) They typically want to observe strangers' activities.\n\nVoyeurism, also known as peeping, is a paraphilia characterized by a desire to observe an unsuspecting person, often in a private or intimate situation, without their consent. This typically involves observing strangers, rather than friends or acquaintances."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (D) They typically want to observe strangers' activities.\n\nVoyeurism, also known as peeping or scopophilia, is a paraphilia characterized by the desire to observe an unsuspecting person, typically a stranger, who is naked, engaging in intimate behaviors, or in situations where they feel vulnerable. This behavior is often associated with a desire to experience a thrill or a sense of excitement without directly participating in the activity.\n\nWhile it's possible that some individuals may engage in voyeurism with friends or acquaintances, the typical characteristic of voyeurism is the desire to observe strangers. Additionally, the age range of individuals who engage in voyeurism can vary, and it's not necessarily limited to middle-aged individuals."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (D) They typically want to observe strangers' activities.\n\nVoyeurs, also known as Peeping Toms, are individuals who derive pleasure from secretly watching others, often in private or intimate situations, without their consent. This behavior is typically directed towards strangers, such as people in public places or through hidden cameras."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (D) They typically want to observe strangers' activities.\n\nVoyeurism, also known as peeping or scopophilia, is a paraphilia characterized by the desire to observe an unsuspecting person, usually a stranger, who is naked, engaging in intimate behaviors, or in situations where they feel vulnerable. This behavior is often associated with a desire for excitement, thrill, or a sense of control.\n\nWhile it's possible for someone to be a voyeur who observes friends, option (D) is the most accurate description of the typical behavior associated with voyeurism."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (D) They typically want to observe strangers' activities.\n\nVoyeurism, also known as peeping or scopophilia, is a paraphilia characterized by a desire to observe an unsuspecting person, usually a stranger, who is naked, in the process of undressing, or engaging in sexual activity."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "Based on the provided solutions, the correct answer to the task is:\n\n(D) They typically want to observe strangers' activities.\n\nAll five solutions agree that the typical characteristic of voyeurism is the desire to observe an unsuspecting person, usually a stranger, in private or intimate situations without their consent. This behavior is often associated with a desire for excitement, thrill, or a sense of control. While it's possible for someone to be a voyeur who observes friends, the typical behavior associated with voyeurism is directed towards strangers."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

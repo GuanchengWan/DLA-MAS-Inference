@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nThe ancient city of Cahokia contained more than _______ and a population of around _______.\n\nChoose the correct answer from the following options:\n(A) 120 earthen mounds; 10,000\n(B) 60 burial mounds; 2,000\n(C) 50 religious monuments; 5,000\n(D) 200 pyramidal mounds; 200,000",
+  "query_index": 231,
+  "timestamp": 1756839810.7216713,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nThe ancient city of Cahokia contained more than _______ and a population of around _______.\n\nChoose the correct answer from the following options:\n(A) 120 earthen mounds; 10,000\n(B) 60 burial mounds; 2,000\n(C) 50 religious monuments; 5,000\n(D) 200 pyramidal mounds; 200,000"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (A) 120 earthen mounds; 10,000.\n\nCahokia was a major pre-Columbian Native American city located near present-day Collinsville, Illinois. It was built and inhabited by the Mississippian culture. The city included over 120 earthen mounds spread across six miles and had a population estimated to be around 10,000 at its peak."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (A) 120 earthen mounds; 10,000.\n\nCahokia was a major center of Mississippian culture located near present-day Collinsville, Illinois. It was home to over 120 earthen mounds and supported a population of around 10,000 people at its peak, making it one of the largest and most complex archaeological sites north of Mexico before the arrival of Europeans."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (A) 120 earthen mounds; 10,000.\n\nCahokia was a major center of Mississippian culture located near present-day Collinsville, Illinois. At its peak between A.D. 1050 and 1350, it was one of the largest urban centers in North America, with an estimated population of about 10,000 people. The city featured over 120 earthen mounds, which were used for various purposes including ceremonial, residential, and elite burials."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (A) 120 earthen mounds; 10,000.\n\nCahokia was a major pre-Columbian Native American city located near present-day Collinsville, Illinois. It is known for its large number of earthen mounds and its significant population size. The site includes over 120 mounds spread across more than 6 square kilometers, with a peak population estimated at around 10,000 people."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (A) 120 earthen mounds; 10,000.\n\nCahokia was a major center of Mississippian culture located near present-day Collinsville, Illinois. It flourished from approximately 600 to 1400 CE. The site included over 120 earthen mounds and had a population estimated at around 10,000 people at its peak. This makes option (A) the accurate choice among the given options."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing all the provided solutions, they all agree on the same answer: (A) 120 earthen mounds; 10,000.\n\nTherefore, the correct answer to the multiple-choice question is:\n\nThe ancient city of Cahokia contained more than **120 earthen mounds** and a population of around **10,000**."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat are self-executing treaties?\n\nChoose the correct answer from the following options:\n(A) Self-executing treaties are adopted only by the executive\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n(C) Self-executing rely on implementing measures stipulated in the treaty Itself\n(D) Self-executing treaties follow the doctrine of transformation",
+  "query_index": 260,
+  "timestamp": 1756839878.444003,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat are self-executing treaties?\n\nChoose the correct answer from the following options:\n(A) Self-executing treaties are adopted only by the executive\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n(C) Self-executing rely on implementing measures stipulated in the treaty Itself\n(D) Self-executing treaties follow the doctrine of transformation"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are international agreements that, upon ratification, become part of the domestic law of the states that have ratified them without the need for any additional legislative action. They are considered to be clear and precise enough that they can be directly applied within the domestic legal system."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are international agreements that, upon ratification, become part of the domestic law of the states parties without the need for any additional legislative action. They are considered to be clear and precise enough that they can be directly applied within the legal system of the state without the necessity of further domestic legislation."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are agreements that, once ratified, become part of domestic law without the need for additional legislation or implementation by national authorities. This means they can be directly applied and enforced within the domestic legal system. The clarity and precision of the treaty terms are crucial for it to be considered self-executing."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are agreements that, upon ratification, automatically become part of the domestic law of the states involved without the need for additional legislative action. They are typically clear and specific, allowing them to be directly applied by courts and other governmental bodies."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(B) Self-executive treaties are clear and precise enough so as not to require any further implementing measures\n\nSelf-executing treaties are those that, upon ratification, become part of the domestic law without the need for additional legislation or implementing measures. They are typically clear and precise in their terms, allowing them to be directly applied by courts and other governmental bodies."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, it is clear that all solutions correctly identify the same answer: (B) Self-executing treaties are clear and precise enough so as not to require any further implementing measures.\n\nThis answer accurately describes self-executing treaties, which are international agreements that, upon ratification, automatically become part of the domestic law of the states that have ratified them without the need for additional legislative action. The clarity and precision of the treaty terms are crucial for it to be considered self-executing, allowing it to be directly applied within the domestic legal system.\n\nTherefore, the final answer to the question \"What are self-executing treaties?\" is:\n\n(B) Self-executing treaties are clear and precise enough so as not to require any further implementing measures."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

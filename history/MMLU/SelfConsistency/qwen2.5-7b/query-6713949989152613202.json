@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhich of the treatments below has not demonstrated efficacy in BED\n\n\nChoose the correct answer from the following options:\n(A) Cognitive Behavioural Therapy\n(B) Antidepressants (Fluoxetine, Sertraline)\n(C) Antiobesity agents (Orlistat, Sibutramine)\n(D) Benzodizepines (Diazepam, Alprazolam)",
+  "query_index": 313,
+  "timestamp": 1756839986.82231,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhich of the treatments below has not demonstrated efficacy in BED\n\n\nChoose the correct answer from the following options:\n(A) Cognitive Behavioural Therapy\n(B) Antidepressants (Fluoxetine, Sertraline)\n(C) Antiobesity agents (Orlistat, Sibutramine)\n(D) Benzodizepines (Diazepam, Alprazolam)"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(D) Benzodiazepines (Diazepam, Alprazolam)\n\nBenzodiazepines have not been shown to be effective in the treatment of Binge Eating Disorder (BED). The other options—Cognitive Behavioral Therapy, antidepressants like Fluoxetine and Sertraline, and antiobesity agents like Orlistat and Sibutramine—have demonstrated some efficacy in treating BED."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(D) Benzodiazepines (Diazepam, Alprazolam)\n\nBenzodiazepines have not been shown to be effective in treating Binge Eating Disorder (BED). Cognitive Behavioral Therapy (CBT), antidepressants like Fluoxetine and Sertraline, and antiobesity agents like Orlistat and Sibutramine have all demonstrated some level of efficacy in managing BED symptoms."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(D) Benzodiazepines (Diazepam, Alprazolam)\n\nBenzodiazepines have not been shown to be effective in the treatment of Binge Eating Disorder (BED). Cognitive Behavioral Therapy (CBT), antidepressants like Fluoxetine and Sertraline, and anti-obesity agents such as Orlistat and Sibutramine have all demonstrated some efficacy in treating BED."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(D) Benzodiazepines (Diazepam, Alprazolam)\n\nBenzodiazepines have not been shown to be effective for binge eating disorder (BED). Cognitive Behavioral Therapy (CBT), antidepressants like Fluoxetine and Sertraline, and anti-obesity agents such as Orlistat and Sibutramine have all demonstrated some level of efficacy in treating BED."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(D) Benzodiazepines (Diazepam, Alprazolam)\n\nBenzodiazepines have not been shown to be effective for the treatment of Binge Eating Disorder (BED). Cognitive Behavioral Therapy (CBT), antidepressants like Fluoxetine and Sertraline, and anti-obesity agents such as Orlistat and Sibutramine have all demonstrated some efficacy in treating BED."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After reviewing the provided solutions, they all correctly identify that (D) Benzodiazepines (Diazepam, Alprazolam) have not demonstrated efficacy in treating Binge Eating Disorder (BED). Therefore, the final answer to the task is:\n\nThe correct answer is:\n\n(D) Benzodiazepines (Diazepam, Alprazolam)"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

@@ -1,0 +1,38 @@
+{
+    "llama-3.3-70b-instruct": {
+        "model_list": [
+            {"model_name": "llama-3.3-70b-instruct", "model_url": "http://a.b.c.d:e/v1", "api_key": "EMPTY"}
+        ],
+        "max_workers_per_model": 10
+    },
+    "gpt-4o-mini-2024-07-18": {
+        "model_list": [
+            {"model_name": "gpt-4o-mini-2024-07-18", "model_url": "http://a.b.c.d:e/v1", "api_key": "xyz"}
+        ],
+        "max_workers_per_model": 10
+    },
+    "gpt-4o-mini": {
+        "model_list": [
+            {"model_name": "gpt-4o-mini", 
+            "model_url": "URL", 
+            "api_key": "API-KEY"}
+        ],
+        "max_workers_per_model": 10
+    },
+    "MODEL": {
+        "model_list": [
+            {"model_name": "../models/tgdpo-qwen2.5-lr1.35-5_180check", 
+            "model_url": "http://localhost:8004/v1", 
+            "api_key": "sk-local"}
+        ],
+        "max_workers_per_model": 10
+    }
+    
+
+
+    
+
+    
+    
+    
+}

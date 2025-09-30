@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nThe basic code of ethical research (respect for persons, beneficence, and justice) was first established by the:\n\nChoose the correct answer from the following options:\n(A) Nuremberg Code\n(B) Declaration of Helsinki\n(C) CIOMS\n(D) Belmont Report",
+  "query_index": 215,
+  "timestamp": 1756839774.67802,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nThe basic code of ethical research (respect for persons, beneficence, and justice) was first established by the:\n\nChoose the correct answer from the following options:\n(A) Nuremberg Code\n(B) Declaration of Helsinki\n(C) CIOMS\n(D) Belmont Report"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (D) Belmont Report. The Belmont Report, issued in 1979 by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, outlines the three fundamental ethical principles of respect for persons, beneficence, and justice that guide the ethical conduct of research involving human subjects."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (D) Belmont Report.\n\nThe Belmont Report, released in 1979 by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, outlines the three fundamental ethical principles of respect for persons, beneficence, and justice as the basis for conducting research involving human subjects. These principles have become foundational in the ethical guidelines for research globally."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (D) Belmont Report.\n\nThe Belmont Report, released in 1979 by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, established the basic ethical principles for research involving human subjects: respect for persons, beneficence, and justice. These principles have become foundational in guiding ethical research practices globally."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (D) Belmont Report.\n\nThe Belmont Report, released in 1979 by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, outlines the three fundamental ethical principles of respect for persons, beneficence, and justice as the basis for conducting research involving human subjects. These principles have become foundational in guiding ethical research practices globally."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (D) Belmont Report. The Belmont Report, released in 1979 by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, established the basic ethical principles of respect for persons, beneficence, and justice as fundamental to the ethical conduct of research involving human subjects."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, all of them correctly identify the correct answer as (D) Belmont Report. The Belmont Report, indeed, was released in 1979 by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, and it established the three fundamental ethical principles of respect for persons, beneficence, and justice as the cornerstone for the ethical conduct of research involving human subjects.\n\nTherefore, the final answer to the task is:\n\nThe basic code of ethical research (respect for persons, beneficence, and justice) was first established by the:\n\n(D) Belmont Report"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\n With which branch of Islam are the Isma'ilis are associated?\n\nChoose the correct answer from the following options:\n(A) The Sunni\n(B) The Shi'a\n(C) The Sufi\n(D) The Ahmadiyya",
+  "query_index": 188,
+  "timestamp": 1756832285.998777,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\n With which branch of Islam are the Isma'ilis are associated?\n\nChoose the correct answer from the following options:\n(A) The Sunni\n(B) The Shi'a\n(C) The Sufi\n(D) The Ahmadiyya"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (B) The Shi'a.\n\nThe Isma'ilis are a branch of Shia Islam, specifically a sect that emerged from the Isma'ili branch of Shia Islam. They are known for their distinctive interpretations of Islamic theology and their unique practices."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (B) The Shi'a.\n\nThe Isma'ilis are a branch of Shia Islam. They are a minority group within Shia Islam and have their own distinct traditions and interpretations of Islamic law. The Isma'ilis are known for their unique theology and practices, which have developed over centuries."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (B) The Shi'a.\n\nThe Isma'ilis are a branch of Shia Islam, specifically belonging to the Nizari Ismaili sect, which is a Shia Islamic denomination. They are known for their unique interpretation of Islamic theology and their distinct organizational structure, led by the Aga Khan."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(B) The Shi'a\n\nIsma'ilis are a branch of Shia Islam, specifically a subsect within the larger Shia tradition. They are known for their distinct theological and historical perspectives, which differ from those of the Twelver Shia and other Shia subsects."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (B) The Shi'a.\n\nThe Isma'ilis are a branch of Shia Islam, a minority branch of Islam that emerged during the early days of Islam. They are known for their unique interpretations and practices, which often differ from those of the Sunni and other Shia branches."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing all the provided solutions, I can confidently conclude that the correct answer is indeed (B) The Shi'a.\n\nAll the solutions agree that the Isma'ilis are associated with Shia Islam, and none of them suggest any other branch of Islam such as Sunni, Sufi, or Ahmadiyya. The solutions provide varying levels of detail about the Isma'ilis' unique interpretations, practices, and organizational structure, but they all consistently identify the Isma'ilis as a branch of Shia Islam.\n\nTherefore, based on the collective evidence from all the solutions, the final answer to the task is:\n\n(B) The Shi'a"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

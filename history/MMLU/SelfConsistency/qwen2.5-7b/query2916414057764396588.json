@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nAccording to humanistic psychologists, psychological disorders are most likely caused by\n\nChoose the correct answer from the following options:\n(A) neurochemical imbalances.\n(B) unhealthy attributional styles.\n(C) learned associations.\n(D) unfulfilled needs.",
+  "query_index": 320,
+  "timestamp": 1756840003.3025546,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nAccording to humanistic psychologists, psychological disorders are most likely caused by\n\nChoose the correct answer from the following options:\n(A) neurochemical imbalances.\n(B) unhealthy attributional styles.\n(C) learned associations.\n(D) unfulfilled needs."
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer according to humanistic psychology is:\n\n(D) unfulfilled needs.\n\nHumanistic psychologists, such as Abraham Maslow and Carl Rogers, emphasize the importance of self-actualization and the fulfillment of needs in psychological well-being. They believe that psychological disorders often arise from blocked growth or unmet needs rather than from neurochemical imbalances, attributional styles, or learned associations."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer according to humanistic psychologists is:\n\n(D) unfulfilled needs.\n\nHumanistic psychology emphasizes the importance of personal growth, self-actualization, and fulfilling one's potential. From this perspective, psychological disorders often stem from unmet needs or a lack of fulfillment in areas such as love, belonging, esteem, and self-actualization."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "According to humanistic psychologists, psychological disorders are most likely caused by (D) unfulfilled needs.\n\nHumanistic psychology emphasizes the importance of self-actualization and the fulfillment of one's potential. From this perspective, psychological issues often arise when an individual's basic needs for growth, self-expression, and meaningful existence are not met."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "According to humanistic psychologists, psychological disorders are most likely caused by (D) unfulfilled needs.\n\nHumanistic psychology emphasizes the importance of self-actualization and the fulfillment of basic human needs such as love, belonging, and personal growth. When these needs are not met, it can lead to psychological distress and disorders. This perspective contrasts with other psychological theories that might focus more on neurochemical imbalances, cognitive distortions, or learned behaviors."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "According to humanistic psychologists, psychological disorders are most likely caused by (D) unfulfilled needs.\n\nHumanistic psychology emphasizes the importance of self-actualization and the fulfillment of basic human needs for personal growth and well-being. When these needs are not met, it can lead to psychological distress or disorders. This perspective contrasts with other psychological theories that might focus more on neurochemical imbalances, cognitive processes, or behavioral conditioning."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "The correct answer according to humanistic psychology is:\n\n(D) unfulfilled needs.\n\nThis conclusion is consistent across all provided solutions. Humanistic psychology, as represented by theorists like Abraham Maslow and Carl Rogers, focuses on the individual's potential for growth and self-actualization. According to this perspective, psychological disorders often result from obstacles that prevent individuals from achieving their full potential and meeting their fundamental needs for love, belonging, esteem, and self-actualization. Therefore, option (D) accurately reflects the core tenets of humanistic psychology regarding the causes of psychological disorders."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

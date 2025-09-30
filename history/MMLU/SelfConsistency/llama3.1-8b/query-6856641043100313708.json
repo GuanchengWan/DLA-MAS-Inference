@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nThere are three different sections to sit in at a baseball park. The number of people who can sit in each section is described below.\n* red section seats 200 people\n* blue section seats 20 fewer people than the red section\n* green section seats 2 times as many people as the blue section\nWhat is the total number of people who can sit in the baseball park?\n\nChoose the correct answer from the following options:\n(A) 260\n(B) 380\n(C) 640\n(D) 740",
+  "query_index": 430,
+  "timestamp": 1756832905.6530602,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nThere are three different sections to sit in at a baseball park. The number of people who can sit in each section is described below.\n* red section seats 200 people\n* blue section seats 20 fewer people than the red section\n* green section seats 2 times as many people as the blue section\nWhat is the total number of people who can sit in the baseball park?\n\nChoose the correct answer from the following options:\n(A) 260\n(B) 380\n(C) 640\n(D) 740"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "To find the total number of people who can sit in the baseball park, we need to calculate the capacity of each section.\n\n1. The red section seats 200 people.\n2. The blue section seats 20 fewer people than the red section, so it seats 200 - 20 = 180 people.\n3. The green section seats 2 times as many people as the blue section, so it seats 2 * 180 = 360 people.\n\nNow, we add up the capacities of all three sections:\n200 (red) + 180 (blue) + 360 (green) = 740\n\nThe correct answer is (D) 740."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "To find the total number of people who can sit in the baseball park, we need to determine the number of people who can sit in each section.\n\nThe red section seats 200 people.\n\nThe blue section seats 20 fewer people than the red section, so it seats 200 - 20 = 180 people.\n\nThe green section seats 2 times as many people as the blue section, so it seats 2 * 180 = 360 people.\n\nNow, let's add up the number of people who can sit in each section to find the total number of people who can sit in the baseball park:\n\n200 (red) + 180 (blue) + 360 (green) = 740\n\nSo, the correct answer is (D) 740."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "To find the total number of people who can sit in the baseball park, we need to find the number of people who can sit in each section and add them together.\n\n* Red section seats 200 people.\n* Blue section seats 20 fewer people than the red section, so it seats 200 - 20 = 180 people.\n* Green section seats 2 times as many people as the blue section, so it seats 2 * 180 = 360 people.\n\nNow, let's add the number of people who can sit in each section:\n200 (red) + 180 (blue) + 360 (green) = 740\n\nThe correct answer is (D) 740."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "To find the total number of people who can sit in the baseball park, we need to determine the number of people who can sit in each section.\n\n1. The red section seats 200 people.\n2. The blue section seats 20 fewer people than the red section. So, the blue section seats 200 - 20 = 180 people.\n3. The green section seats 2 times as many people as the blue section. So, the green section seats 2 * 180 = 360 people.\n\nNow, let's add up the number of people who can sit in each section:\n200 (red) + 180 (blue) + 360 (green) = 740\n\nThe correct answer is (D) 740."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "To find the total number of people who can sit in the baseball park, we need to calculate the number of people who can sit in each section and add them up.\n\n1. The red section seats 200 people.\n2. The blue section seats 20 fewer people than the red section, so it seats 200 - 20 = 180 people.\n3. The green section seats 2 times as many people as the blue section, so it seats 2 * 180 = 360 people.\n\nNow, let's add up the number of people who can sit in each section:\n200 (red) + 180 (blue) + 360 (green) = 740\n\nTherefore, the correct answer is (D) 740."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "Based on the provided solutions, we can see that all of them follow the same steps to calculate the total number of people who can sit in the baseball park:\n\n1. The red section seats 200 people.\n2. The blue section seats 20 fewer people than the red section, so it seats 200 - 20 = 180 people.\n3. The green section seats 2 times as many people as the blue section, so it seats 2 * 180 = 360 people.\n4. Add up the capacities of all three sections: 200 (red) + 180 (blue) + 360 (green) = 740\n\nAll the solutions arrive at the same answer, which is 740. Therefore, the correct answer to the task is:\n\n(D) 740"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

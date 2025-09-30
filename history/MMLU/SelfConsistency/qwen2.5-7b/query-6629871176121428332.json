@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\n Who is the eighth-century CE female poet worshipped throughout many South Indian temples dedicated to Vishnu?\n\nChoose the correct answer from the following options:\n(A) Andal\n(B) Devi\n(C) Ganga\n(D) Kali",
+  "query_index": 223,
+  "timestamp": 1756839792.946741,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\n Who is the eighth-century CE female poet worshipped throughout many South Indian temples dedicated to Vishnu?\n\nChoose the correct answer from the following options:\n(A) Andal\n(B) Devi\n(C) Ganga\n(D) Kali"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (A) Andal.\n\nAndal is a prominent figure in South Indian Hindu tradition, particularly associated with devotion to Lord Vishnu. She is one of the twelve Alvars, saints who are celebrated for their devotion to Vishnu and whose poems form part of the Divya Prabandham, a collection of Tamil devotional hymns. Andal is known for her deep spiritual love for Vishnu and is revered in many Vishnu temples across South India."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (A) Andal.\n\nAndal is a revered 9th-century Tamil poet and saint who is one of the twelve Alvars, saints who are celebrated for their devotion to Vishnu. She is particularly famous for her work \"Thiruppavai\" and \"Nakshatra Deepa,\" and she is worshipped in many South Indian temples dedicated to Vishnu, especially those that celebrate the deity in his form as Perumal or Vishnu."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (A) Andal.\n\nAndal is a revered 9th-century Tamil poet and saint associated with Vaishnavism, a branch of Hinduism that worships Vishnu as the supreme god. She is one of the twelve Alvars, saints who are celebrated for their devotion to Vishnu. Andal is particularly famous for her work \"Thiruppavai\" and \"Nakshatra Deepa,\" and she is often depicted in South Indian temples as a devotee of Lord Vishnu. While some of the other names listed (like Devi, which can refer to various goddesses, or Kali, a prominent goddess in Hinduism) might be associated with worship in different contexts, Andal is specifically the eighth-century CE female poet worshipped in many South Indian temples dedicated to Vishnu."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (A) Andal.\n\nAndal is a prominent figure in Tamil Saivism and is also revered in Vaishnavism for her devotion to Lord Vishnu. She is known for her twelve divine songs, the Thiruppavai, which are sung during the month of Margazhi (December–January) in South India. Andal is one of the twelve Alvars, saints who are celebrated for their devotion to Vishnu, and she is the only female among them. She is widely worshipped in many temples dedicated to Vishnu across South India."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (A) Andal.\n\nAndal is a revered 9th-century Tamil poet and saint who is considered one of the twelve Alvars, devotees of Vishnu. She is particularly celebrated in South India, especially in Tamil Nadu, for her devotion to Lord Vishnu and her poetic works, including the Periyapuranam and the Thiruppavai. Temples dedicated to Vishnu often honor her as a divine figure and a role model of devotion."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, it is clear that all solutions correctly identify Andal as the eighth-century CE female poet worshipped throughout many South Indian temples dedicated to Vishnu. The slight variations in details about her time period, specific works, and the context of her worship do not change the core fact that Andal is the correct answer.\n\nTherefore, the final answer to the task is:\n\n(A) Andal"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

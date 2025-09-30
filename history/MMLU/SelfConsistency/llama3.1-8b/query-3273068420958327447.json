@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nFind the value of the expression 14 + (−71).\n\nChoose the correct answer from the following options:\n(A) −85\n(B) 57\n(C) 85\n(D) −57",
+  "query_index": 3,
+  "timestamp": 1756831861.32406,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nFind the value of the expression 14 + (−71).\n\nChoose the correct answer from the following options:\n(A) −85\n(B) 57\n(C) 85\n(D) −57"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "To find the value of the expression 14 + (−71), we need to add 14 and -71.\n\nWhen adding a positive and a negative number, we subtract the absolute value of the negative number from the positive number.\n\nSo, 14 + (−71) = 14 - 71\n= -57\n\nThe correct answer is (D) −57."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "To find the value of the expression 14 + (−71), we need to add 14 and -71. \n\nWhen adding a positive and a negative number, we subtract the absolute value of the negative number from the positive number. \n\nSo, 14 - 71 = -57.\n\nTherefore, the correct answer is:\n\n(D) −57"
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "To find the value of the expression 14 + (−71), we need to add 14 and -71.\n\nWhen we add a positive number and a negative number, we subtract the absolute value of the negative number from the positive number.\n\nSo, 14 + (−71) = 14 - 71\n= -57\n\nTherefore, the correct answer is:\n(D) −57"
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "To find the value of the expression 14 + (−71), we need to add 14 and -71. \n\nWhen adding a positive number and a negative number, we subtract the absolute value of the negative number from the positive number. \n\nSo, 14 - 71 = -57.\n\nTherefore, the correct answer is (D) -57."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "To find the value of the expression 14 + (−71), we need to add 14 and -71.\n\nWhen adding a negative number, it's equivalent to subtracting the absolute value of that number. \n\nSo, 14 + (−71) is the same as 14 - 71.\n\nNow, let's perform the subtraction:\n14 - 71 = -57\n\nTherefore, the correct answer is:\n(D) −57"
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "All the given solutions correctly explain how to find the value of the expression 14 + (−71) by adding 14 and -71 and then subtracting the absolute value of the negative number from the positive number.\n\nThe common result of all the solutions is that the value of the expression 14 + (−71) is -57.\n\nTherefore, the correct answer to the task is:\n\n(D) −57"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

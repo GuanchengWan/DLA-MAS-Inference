@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nThis question refers to the following information.\nUnder the name of Chartist well-meaning inconsiderate men and other misled men have in very many cases, all over the country from the extreme west to the extreme east and from Brighton in the south to nearly the extreme north of Scotland, denounced every man who is not a working man, applied to him, the grossest epithets and most atrocious intentions and conduct, have threatened them with vengeance and in some places, have proposed plans for the seizure and division of their property—numbers of misled men and others of bad character, under the self-denomination of Chartists have gone from place to place and in the most violent manner disturbed and dispersed meetings of various kinds. Your Committee object to the words Household Suffrage since under any honest definition of the words—they would exclude a large majority of the men of these kingdoms—and because they have become reasonably obnoxious to the political portion of the working people.\n—Excerpt of a letter from British social reformer Francis Place, written in 1842\nThe primary goal of the Chartist movement was which of the following?\n\nChoose the correct answer from the following options:\n(A) Universal suffrage\n(B) Universal male suffrage\n(C) Universal health care\n(D) Social security and unemployment insurance",
+  "query_index": 446,
+  "timestamp": 1756832933.2377524,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nThis question refers to the following information.\nUnder the name of Chartist well-meaning inconsiderate men and other misled men have in very many cases, all over the country from the extreme west to the extreme east and from Brighton in the south to nearly the extreme north of Scotland, denounced every man who is not a working man, applied to him, the grossest epithets and most atrocious intentions and conduct, have threatened them with vengeance and in some places, have proposed plans for the seizure and division of their property—numbers of misled men and others of bad character, under the self-denomination of Chartists have gone from place to place and in the most violent manner disturbed and dispersed meetings of various kinds. Your Committee object to the words Household Suffrage since under any honest definition of the words—they would exclude a large majority of the men of these kingdoms—and because they have become reasonably obnoxious to the political portion of the working people.\n—Excerpt of a letter from British social reformer Francis Place, written in 1842\nThe primary goal of the Chartist movement was which of the following?\n\nChoose the correct answer from the following options:\n(A) Universal suffrage\n(B) Universal male suffrage\n(C) Universal health care\n(D) Social security and unemployment insurance"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (B) Universal male suffrage.\n\nAlthough the excerpt mentions \"Household Suffrage\" which would exclude a large majority of men, it does not explicitly state the primary goal of the Chartist movement. However, based on the context and historical knowledge, the Chartist movement primarily aimed for universal male suffrage, which was the right to vote for all men, regardless of property ownership."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "Based on the provided excerpt from Francis Place's letter, the correct answer is:\n\n(B) Universal male suffrage\n\nAlthough the excerpt mentions \"Household Suffrage,\" which would exclude a large majority of men, it implies that the primary goal of the Chartist movement was universal male suffrage. The term \"Household Suffrage\" was likely used by opponents of the movement to discredit it, but the underlying goal was to extend voting rights to all men, regardless of their property ownership or social status."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "Based on the information provided, the correct answer is:\n\n(B) Universal male suffrage\n\nThe excerpt mentions that the committee objects to the words \"Household Suffrage\" because it would exclude a large majority of men, implying that the primary goal of the Chartist movement was actually universal male suffrage, not household suffrage."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "Based on the information provided in the excerpt from Francis Place's letter, the correct answer is:\n\n(B) Universal male suffrage\n\nThe term \"Household Suffrage\" is mentioned, but it is rejected by the committee due to its exclusion of a large majority of men and its negative connotations among the working class. However, the rejection of \"Household Suffrage\" suggests that the committee is advocating for a broader suffrage that includes more men, which aligns with the concept of universal male suffrage."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (B) Universal male suffrage.\n\nThe excerpt from Francis Place's letter describes the actions and goals of the Chartist movement, which aimed to achieve male suffrage. Although the term \"universal suffrage\" might seem more inclusive, the movement primarily focused on granting the right to vote to all men, not necessarily women. The mention of \"Household Suffrage\" being objectionable due to excluding a large majority of men also supports this interpretation."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "The correct answer is (B) Universal male suffrage.\n\nAll the solutions provided agree that the primary goal of the Chartist movement was universal male suffrage. They argue that the excerpt from Francis Place's letter mentions \"Household Suffrage\" as a rejected term due to its exclusion of a large majority of men, which implies that the actual goal of the movement was to extend voting rights to all men, regardless of their property ownership or social status.\n\nThe mention of \"Household Suffrage\" being objectionable due to excluding a large majority of men supports the interpretation that the Chartist movement aimed for universal male suffrage. This is further reinforced by historical knowledge of the Chartist movement, which primarily focused on achieving male suffrage.\n\nTherefore, based on the provided information and solutions, the correct answer is (B) Universal male suffrage."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

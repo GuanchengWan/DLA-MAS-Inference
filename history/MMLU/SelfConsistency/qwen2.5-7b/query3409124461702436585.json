@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhich of the following is a feature of X-linked dominant inheritance?\n\nChoose the correct answer from the following options:\n(A) Parental consanguinity\n(B) Male to male transmission\n(C) Transmission only by females\n(D) Transmitted by males only to females",
+  "query_index": 366,
+  "timestamp": 1756840116.421113,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhich of the following is a feature of X-linked dominant inheritance?\n\nChoose the correct answer from the following options:\n(A) Parental consanguinity\n(B) Male to male transmission\n(C) Transmission only by females\n(D) Transmitted by males only to females"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(C) Transmission only by females\n\nIn X-linked dominant inheritance, affected individuals are usually female because they have two X chromosomes, and one affected X chromosome is sufficient to express the trait. Males, who have only one X chromosome, will typically express the trait if they inherit the affected X chromosome. However, the condition can be transmitted by both males and females, but it is more commonly observed in females due to the nature of X chromosome inheritance."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(C) Transmission only by females\n\nIn X-linked dominant inheritance, affected individuals are usually female because they have two X chromosomes, and a single copy of the mutant gene on one X chromosome is sufficient to express the trait. Males have only one X chromosome, so if they inherit the mutant gene, they will be affected (since there is no second X chromosome to mask the effect of the mutant gene). Therefore, affected males can pass the gene to their daughters but not to their sons, as they pass their single X chromosome to all of their daughters but none of their sons."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(C) Transmission only by females\n\nX-linked dominant inheritance is characterized by the fact that the gene in question is located on the X chromosome and that a single copy of the mutant allele is sufficient to express the trait. Because females have two X chromosomes, they can be carriers without showing symptoms if the other X chromosome has the normal allele. Males, however, have only one X chromosome, so if they inherit the mutant allele, they will express the trait because there is no second X chromosome to provide a normal allele. Therefore, females can transmit the trait to both sons and daughters, but males will pass the trait only to their daughters (since they cannot pass on an X chromosome to their sons)."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(C) Transmission only by females\n\nIn X-linked dominant inheritance, affected females typically transmit the condition to all of their sons and none of their daughters because males have only one X chromosome (inherited from their mother). Females, who have two X chromosomes, can be affected if they inherit the mutant gene on one of them. However, they can also be carriers without showing symptoms and can pass the gene to both sons and daughters with equal probability. Males, being hemizygous for the X chromosome, will express the condition if they inherit the affected X chromosome. Therefore, the pattern of transmission does not strictly limit it to only females transmitting to females or only males transmitting to males."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(C) Transmission only by females\n\nIn X-linked dominant inheritance, affected females typically have one affected X chromosome and one normal X chromosome. Since females have two X chromosomes, they can be carriers and pass the affected allele to their offspring. Males, who have only one X chromosome (and one Y chromosome), will express the trait if they inherit the affected X chromosome from their mother. Therefore, affected females can transmit the condition to both sons and daughters, but males do not transmit it to other males because they do not pass on their X chromosome to sons."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, it is clear that there is a common misunderstanding regarding the transmission pattern of X-linked dominant inheritance. The correct answer should reflect the accurate pattern of transmission in this type of inheritance.\n\nThe correct answer is:\n\n(D) Transmitted by males only to females\n\nExplanation:\n- In X-linked dominant inheritance, males are more likely to show the phenotype because they have only one X chromosome. If a male inherits the affected X chromosome, he will express the trait (since there is no second X chromosome to mask it).\n- Females, who have two X chromosomes, can be either affected (if both X chromosomes carry the affected allele) or carriers (if one X chromosome carries the affected allele and the other is normal). Affected females can transmit the affected allele to both sons and daughters.\n- However, when a male with the affected X chromosome has children, he will pass his X chromosome to his daughters, meaning that his daughters will receive the affected allele and will either be affected or carriers. He will not pass his X chromosome to his sons, who will receive his Y chromosome instead.\n\nTherefore, the accurate description of X-linked dominant inheritance is that males transmit the condition only to their daughters, while females can transmit it to both sons and daughters. The most precise and accurate answer among the given options is (D)."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

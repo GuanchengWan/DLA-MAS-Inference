@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\n The most common form of cosmopolitanism is _____ cosmopolitanism, according to which those in a position to do so have an obligation to assist those in need because of poverty and to promote basic human rights.\n\nChoose the correct answer from the following options:\n(A) moral\n(B) political\n(C) cultural\n(D) economic",
+  "query_index": 132,
+  "timestamp": 1756839570.6411889,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\n The most common form of cosmopolitanism is _____ cosmopolitanism, according to which those in a position to do so have an obligation to assist those in need because of poverty and to promote basic human rights.\n\nChoose the correct answer from the following options:\n(A) moral\n(B) political\n(C) cultural\n(D) economic"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (A) moral. According to moral cosmopolitanism, individuals who are in a position to help others have a moral duty to assist those in need due to poverty or to promote basic human rights. This form of cosmopolitanism focuses on ethical obligations rather than political structures, cultural norms, or economic policies."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (A) moral.\n\nAccording to moral cosmopolitanism, individuals who are in a position to help others have a duty to do so, especially when it comes to addressing issues like poverty and promoting basic human rights. This form of cosmopolitanism emphasizes ethical obligations across national boundaries."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (A) moral.\n\nAccording to moral cosmopolitanism, individuals who are in a position to help others have a duty to do so, particularly when it comes to addressing issues like poverty and promoting basic human rights. This form of cosmopolitanism emphasizes ethical obligations and responsibilities across national boundaries."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (A) moral.\n\nAccording to the given statement, the most common form of cosmopolitanism being referred to is moral cosmopolitanism, which emphasizes the moral obligations of individuals to help others who are in need due to poverty or to promote basic human rights."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (A) moral. According to moral cosmopolitanism, individuals who are in a position to help others have a duty to assist those in need due to poverty or to promote basic human rights. This perspective emphasizes ethical obligations rather than political structures, cultural norms, or economic systems."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, all of them correctly identify that the answer is (A) moral. Each solution accurately explains that moral cosmopolitanism emphasizes the ethical obligations of individuals to help others in need, particularly those affected by poverty or in pursuit of basic human rights. Therefore, the final answer to the task is:\n\nThe most common form of cosmopolitanism is **moral** cosmopolitanism."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

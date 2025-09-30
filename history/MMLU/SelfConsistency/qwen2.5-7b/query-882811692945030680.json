@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nFind the value of the expression 14 + (−71).\n\nChoose the correct answer from the following options:\n(A) −85\n(B) 57\n(C) 85\n(D) −57",
+  "query_index": 3,
+  "timestamp": 1756839293.5741112,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nFind the value of the expression 14 + (−71).\n\nChoose the correct answer from the following options:\n(A) −85\n(B) 57\n(C) 85\n(D) −57"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "To solve the expression \\(14 + (-71)\\), you simply add the two numbers together. Since one of the numbers is negative, it's equivalent to subtracting the absolute value of that number from the other:\n\n\\[14 + (-71) = 14 - 71\\]\n\nSubtracting 71 from 14 gives:\n\n\\[14 - 71 = -57\\]\n\nSo, the correct answer is:\n\n(D) −57"
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "To solve the expression \\(14 + (-71)\\), you simply add the two numbers together. Since adding a negative number is the same as subtracting its positive counterpart, this expression can be thought of as:\n\n\\[14 - 71\\]\n\nNow, perform the subtraction:\n\n\\[14 - 71 = -57\\]\n\nTherefore, the correct answer is:\n\n(D) −57"
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "To solve the expression \\(14 + (-71)\\), you need to add the two numbers together. When adding a negative number, it's the same as subtracting the positive value of that number.\n\nSo, \\(14 + (-71) = 14 - 71\\).\n\nNow, subtract 71 from 14:\n\n\\[14 - 71 = -57\\]\n\nTherefore, the correct answer is:\n\n(D) −57"
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "To find the value of the expression \\(14 + (-71)\\), you simply add the two numbers together. Since one of the numbers is negative, it's the same as subtracting the absolute value of that number from the other.\n\nSo, \\(14 + (-71) = 14 - 71 = -57\\).\n\nTherefore, the correct answer is:\n\n(D) −57"
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "To find the value of the expression \\(14 + (-71)\\), you simply add the two numbers together. Since adding a negative number is equivalent to subtracting its positive counterpart, this can be rewritten as:\n\n\\[14 - 71\\]\n\nNow, subtract 71 from 14:\n\n\\[14 - 71 = -57\\]\n\nTherefore, the correct answer is:\n\n(D) −57"
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing all the provided solutions, they all correctly follow the same logical steps to solve the expression \\(14 + (-71)\\). Each solution accurately identifies that adding a negative number is equivalent to subtracting its positive counterpart, and then performs the subtraction \\(14 - 71\\) to arrive at the result \\(-57\\).\n\nTherefore, the correct answer to the expression \\(14 + (-71)\\) is:\n\n(D) −57"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nEthnic identity refers to\n\nChoose the correct answer from the following options:\n(A) cultural practices and beliefs char are non-Western in orientation and perspective\n(B) the collective cultural practices, traditions, and orientations of ethnic minority communities\n(C) a rejection of Caucasian social, cultural, and institutional standards\n(D) the extent to which an individual endorses and practices the ethnocultural traditions of a given group",
+  "query_index": 389,
+  "timestamp": 1756840154.0722096,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nEthnic identity refers to\n\nChoose the correct answer from the following options:\n(A) cultural practices and beliefs char are non-Western in orientation and perspective\n(B) the collective cultural practices, traditions, and orientations of ethnic minority communities\n(C) a rejection of Caucasian social, cultural, and institutional standards\n(D) the extent to which an individual endorses and practices the ethnocultural traditions of a given group"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(D) the extent to which an individual endorses and practices the ethnocultural traditions of a given group\n\nThis definition captures the essence of ethnic identity, which involves an individual's sense of connection to and participation in the cultural practices, traditions, and values of their ethnic group."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(D) the extent to which an individual endorses and practices the ethnocultural traditions of a given group\n\nThis definition captures the essence of ethnic identity, which involves an individual's sense of belonging to and identification with a particular ethnic group, including their cultural practices, traditions, and values."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(D) the extent to which an individual endorses and practices the ethnocultural traditions of a given group\n\nEthnic identity generally refers to how individuals identify with and engage with the cultural traditions, values, and practices of their ethnic group. It involves both personal identification and active participation in these cultural aspects."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(D) the extent to which an individual endorses and practices the ethnocultural traditions of a given group\n\nEthnic identity refers to an individual's sense of belonging to a particular ethnic group and their connection to the cultural, historical, and traditional aspects of that group. It involves both personal identification with the group and the practices and values that are characteristic of it."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(D) the extent to which an individual endorses and practices the ethnocultural traditions of a given group\n\nThis definition captures the essence of ethnic identity, which involves an individual's sense of belonging to and connection with a particular ethnic group, including its cultural practices, traditions, and values."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, all of them correctly identify the same answer: (D) the extent to which an individual endorses and practices the ethnocultural traditions of a given group. This definition accurately captures the concept of ethnic identity as it relates to an individual's sense of belonging and engagement with the cultural practices, traditions, and values of their ethnic group.\n\nTherefore, the final answer to the task is:\n\n(D) the extent to which an individual endorses and practices the ethnocultural traditions of a given group"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

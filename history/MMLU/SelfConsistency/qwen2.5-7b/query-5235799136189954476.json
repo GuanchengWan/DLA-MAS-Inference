@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nThe ________ School of jurisprudence maintains that the law is shaped by logic.\n\nChoose the correct answer from the following options:\n(A) Historical\n(B) Analytical\n(C) Command\n(D) Sociological",
+  "query_index": 495,
+  "timestamp": 1756840400.4617631,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nThe ________ School of jurisprudence maintains that the law is shaped by logic.\n\nChoose the correct answer from the following options:\n(A) Historical\n(B) Analytical\n(C) Command\n(D) Sociological"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (B) Analytical. The Analytical School of jurisprudence, also known as the Formal School, emphasizes that the law can be understood through logical analysis and reasoning, independent of social, historical, or political contexts."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (B) Analytical.\n\nThe Analytical School of jurisprudence, also known as the Formalist School, emphasizes the logical structure and reasoning in law. It focuses on the internal logic and consistency of legal rules and principles, rather than their historical development, social context, or command nature."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (B) Analytical.\n\nThe Analytical School of jurisprudence, also known as the Formalist School, emphasizes the logical structure and reasoning inherent in legal systems. This school of thought holds that laws can be understood through rational analysis and that legal principles can be deduced through logical methods."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (B) Analytical. The Analytical School of jurisprudence, also known as the Formalist School, emphasizes the logical structure and reasoning inherent in legal systems. This school of thought argues that laws can be understood through rational analysis and logical deduction, independent of external factors such as history or social context."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (B) Analytical.\n\nThe Analytical School of jurisprudence, also known as the Formalist School, emphasizes that the law can be understood through logical analysis and reasoning. This school of thought argues that laws should be interpreted based on their logical structure and consistency, rather than their historical context or social consequences."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, it is clear that all the solutions consistently identify the correct answer as (B) Analytical. Each solution accurately describes the Analytical School of jurisprudence and its emphasis on the logical structure and reasoning in law, independent of social, historical, or political contexts.\n\nTherefore, the final answer to the task is:\n\nThe correct answer is (B) Analytical."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

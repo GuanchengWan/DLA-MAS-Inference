@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\n In Buddhism, what are ordained women known as?\n\nChoose the correct answer from the following options:\n(A) Bhikshus\n(B) Bhikshunis\n(C) The Sangha\n(D) Arhats",
+  "query_index": 480,
+  "timestamp": 1756833024.6485605,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\n In Buddhism, what are ordained women known as?\n\nChoose the correct answer from the following options:\n(A) Bhikshus\n(B) Bhikshunis\n(C) The Sangha\n(D) Arhats"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (B) Bhikshunis.\n\nIn Buddhism, Bhikshunis are ordained women who have taken the vows of the Buddhist monastic order. The term \"Bhikshuni\" is derived from the Sanskrit words \"bhikshu,\" meaning \"almsman\" or \"beggar,\" and the suffix \"-ni,\" which indicates a female. Bhikshunis are part of the Buddhist monastic tradition and follow a similar path to that of Bhikshus, the ordained male monks."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (B) Bhikshunis.\n\nIn Buddhism, Bhikshunis (also spelled Bhikkhunis) are ordained women who have taken the vows of the Buddhist monastic order, typically following the Vinaya Pitaka, a set of rules governing monastic life. They are considered equal to Bhikshus (ordained men) in terms of spiritual authority and responsibilities."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (B) Bhikshunis.\n\nIn Buddhism, Bhikshunis are ordained women who have taken the vows of the Buddhist monastic order, typically living in a convent or nunnery. The term \"Bhikshuni\" is derived from the Pali language and means \"almswoman\" or \"female mendicant.\""
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(B) Bhikshunis\n\nIn Buddhism, Bhikshunis are ordained women who have taken the vows of the Buddhist monastic order. The term \"Bhikshuni\" is derived from the Sanskrit words \"bhikshu\" (monk) and the feminine suffix \"-ni,\" indicating a female."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(B) Bhikshunis\n\nIn Buddhism, Bhikshunis are ordained women who have taken the eight precepts and follow the Vinaya rules. They are considered part of the Buddhist monastic community, or Sangha."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "The correct answer is (B) Bhikshunis.\n\nAll the solutions provided explain that Bhikshunis are ordained women in Buddhism who have taken the vows of the Buddhist monastic order. They follow a similar path to that of Bhikshus, the ordained male monks, and are considered equal to them in terms of spiritual authority and responsibilities.\n\nThe term \"Bhikshuni\" is derived from the Sanskrit words \"bhikshu,\" meaning \"almsman\" or \"beggar,\" and the suffix \"-ni,\" which indicates a female. This is consistent across all the solutions provided.\n\nTherefore, based on the information provided in all the solutions, the correct answer is (B) Bhikshunis."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

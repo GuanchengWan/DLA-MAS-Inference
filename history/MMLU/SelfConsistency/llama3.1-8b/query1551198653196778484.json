@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat is jus cogens?\n\nChoose the correct answer from the following options:\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n(B) They are rules of international law that are laid down in multilateral treaties with a wide participation\n(C) They are the decisions of the UN Security Council\n(D) They are the rules of international law on which the ICJ founds its decisions",
+  "query_index": 66,
+  "timestamp": 1756832006.0093584,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat is jus cogens?\n\nChoose the correct answer from the following options:\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n(B) They are rules of international law that are laid down in multilateral treaties with a wide participation\n(C) They are the decisions of the UN Security Council\n(D) They are the rules of international law on which the ICJ founds its decisions"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n\nJus cogens, which is Latin for \"compelling law,\" refers to a set of peremptory norms of international law that are considered fundamental and non-derogable. These norms are considered so fundamental that they cannot be overridden or derogated from by any state, even with its consent. Jus cogens norms are considered to be universal and apply to all states, and they are considered to be a fundamental part of the international legal order."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States.\n\nJus cogens is a Latin term that translates to \"compelling law\" or \"overriding law.\" It refers to a set of peremptory norms of international law that are considered fundamental and non-derogable, meaning they cannot be overridden or modified by any other international agreement or domestic law. These norms are considered to be so fundamental to the principles of international law that they cannot be consented to by states, even if they want to. Examples of jus cogens norms include the prohibition on slavery, torture, and genocide."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n\nJus cogens is a Latin term that translates to \"compelling law\" or \"overriding law.\" It refers to a set of peremptory norms of international law that are considered fundamental and non-derogable, meaning that no state can opt out of them or agree to derogate from them, even with the consent of other states. These norms are considered essential to the protection of basic human rights and the maintenance of international peace and security."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n\nJus cogens is a Latin term that translates to \"compelling law\" or \"overriding law.\" It refers to a set of peremptory norms of international law that are considered so fundamental and essential that they cannot be derogated from or altered by any state or international agreement, even with the consent of all parties involved. These norms are considered to be universal and inalienable, and they are binding on all states and international organizations."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n\nJus cogens, also known as \"compelling law\" or \"emergent law,\" refers to a category of peremptory norms in international law. These norms are considered fundamental and non-derogable, meaning that they cannot be overridden or modified by any other treaty or agreement, even with the consent of the states involved. They are considered to be part of the basic principles of international law and are considered to be universally applicable and binding on all states."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "Based on the provided solutions, the correct answer is:\n\n(A) They are peremptory norms of international law, from which no derogations are allowed and which can never be altered even with the consent of the States\n\nAll the solutions consistently define jus cogens as a set of peremptory norms of international law that are considered fundamental and non-derogable, meaning they cannot be overridden or modified by any other treaty or agreement, even with the consent of the states involved. These norms are considered to be universally applicable and binding on all states, and they are considered to be a fundamental part of the international legal order.\n\nThe other options (B, C, and D) do not accurately describe jus cogens. Option B refers to multilateral treaties, option C refers to the decisions of the UN Security Council, and option D refers to the rules of international law on which the ICJ founds its decisions. These options do not accurately capture the essence of jus cogens as peremptory norms of international law that are considered fundamental and non-derogable."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

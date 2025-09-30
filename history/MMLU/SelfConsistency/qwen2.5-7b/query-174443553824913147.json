@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nAt what age can someone first attend an R-rated movie without an accompanying adult?\n\nChoose the correct answer from the following options:\n(A) 15\n(B) 17\n(C) 18\n(D) 21",
+  "query_index": 398,
+  "timestamp": 1756840173.841782,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nAt what age can someone first attend an R-rated movie without an accompanying adult?\n\nChoose the correct answer from the following options:\n(A) 15\n(B) 17\n(C) 18\n(D) 21"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (C) 18. In the United States, the R rating for movies indicates that individuals under 18 years of age must be accompanied by a parent or adult guardian to view the film. Therefore, someone can first attend an R-rated movie without an accompanying adult at the age of 18."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (C) 18. In the United States, an R-rated movie requires viewers to be at least 18 years old, according to the Motion Picture Association's rating system."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (C) 18. In the United States, an R-rated movie requires viewers to be at least 18 years old, or accompanied by a parent or guardian, to enter a theater and watch the film."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (C) 18. In the United States, the R rating for movies indicates that individuals under 18 years of age must be accompanied by a parent or adult guardian to enter a theater showing an R-rated film. Those who are 18 years old and older can attend an R-rated movie without an accompanying adult."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (C) 18. In the United States, the R rating for movies indicates that individuals under 18 years of age must be accompanied by a parent or adult guardian to view the film. Therefore, someone can first attend an R-rated movie without an accompanying adult at the age of 18."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, they all correctly state that the correct answer is (C) 18. Each solution accurately reflects the Motion Picture Association's (MPA) rating guidelines in the United States, which require individuals under 18 to be accompanied by a parent or adult guardian to view an R-rated movie. Therefore, the final answer to the task is:\n\n(C) 18"
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

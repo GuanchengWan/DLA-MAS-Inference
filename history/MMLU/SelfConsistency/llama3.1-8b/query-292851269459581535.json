@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhich of the following is a feature of X-linked dominant inheritance?\n\nChoose the correct answer from the following options:\n(A) Parental consanguinity\n(B) Male to male transmission\n(C) Transmission only by females\n(D) Transmitted by males only to females",
+  "query_index": 366,
+  "timestamp": 1756832748.1553211,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhich of the following is a feature of X-linked dominant inheritance?\n\nChoose the correct answer from the following options:\n(A) Parental consanguinity\n(B) Male to male transmission\n(C) Transmission only by females\n(D) Transmitted by males only to females"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (D) Transmitted by males only to females.\n\nIn X-linked dominant inheritance, the mutated gene is located on the X chromosome. Females have two X chromosomes (XX), while males have one X and one Y chromosome (XY). \n\nWhen a male with an X-linked dominant mutation is born, he will pass the mutated gene to all his daughters, who will be affected because they inherit the mutated gene on their single X chromosome. However, he will not pass the mutated gene to his sons, who will inherit his Y chromosome instead. \n\nTherefore, males can be carriers of X-linked dominant mutations, but they will not pass the mutation to their sons."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (D) Transmitted by males only to females.\n\nIn X-linked dominant inheritance, the mutated gene is located on the X chromosome. Females have two X chromosomes, while males have one X and one Y chromosome. In X-linked dominant inheritance, a male with the mutated gene will pass it to all of his daughters, who will be affected. However, his sons will inherit the Y chromosome and be unaffected.\n\nThis pattern of inheritance is a key characteristic of X-linked dominant disorders, such as vitamin D-resistant rickets and hypophosphatemic rickets."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (D) Transmitted by males only to females.\n\nIn X-linked dominant inheritance, the mutated gene is located on the X chromosome. Females have two X chromosomes (XX), while males have one X and one Y chromosome (XY). In X-linked dominant inheritance:\n\n- Affected males can pass the mutated gene to all their daughters, who will be affected.\n- Affected females can pass the mutated gene to all their sons, who will be affected, and to all their daughters, who may or may not be affected.\n- Since males only have one X chromosome, they will express the mutated gene if they inherit it.\n\nTherefore, the feature of X-linked dominant inheritance is that males can transmit the mutated gene to their daughters, who will be affected."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (D) Transmitted by males only to females.\n\nIn X-linked dominant inheritance, the mutated gene is located on the X chromosome. Females have two X chromosomes (XX), while males have one X and one Y chromosome (XY). In X-linked dominant inheritance, a single copy of the mutated gene is enough to cause the condition. \n\nSince males have only one X chromosome, they are more likely to express the condition if they inherit the mutated gene. When a male with an X-linked dominant condition reproduces, he can pass the mutated gene to all of his daughters, who will be carriers of the condition. However, he cannot pass the mutated gene to his sons, who will inherit his Y chromosome instead.\n\nTherefore, the correct answer is (D) Transmitted by males only to females."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (D) Transmitted by males only to females.\n\nIn X-linked dominant inheritance, the mutated gene is located on the X chromosome. Females have two X chromosomes (XX), while males have one X and one Y chromosome (XY). In X-linked dominant inheritance, a single copy of the mutated gene is enough to cause the condition.\n\nSince males have only one X chromosome, they will express the condition if they inherit the mutated gene from their mother. Males can then pass the mutated gene to all their daughters, who will be carriers of the condition. However, they cannot pass the mutated gene to their sons, who will inherit their father's Y chromosome instead.\n\nTherefore, X-linked dominant conditions are typically transmitted by males to their daughters, who may be carriers of the condition, and not by males to their sons."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "The correct answer is (D) Transmitted by males only to females.\n\nAll the provided solutions agree on this point, explaining that in X-linked dominant inheritance, a male with the mutated gene can pass it to all his daughters, who will be affected, but he will not pass the mutated gene to his sons, who will inherit the Y chromosome instead.\n\nThe key characteristics of X-linked dominant inheritance are:\n\n- Females have two X chromosomes, while males have one X and one Y chromosome.\n- A single copy of the mutated gene is enough to cause the condition.\n- Males can express the condition if they inherit the mutated gene from their mother.\n- Males can pass the mutated gene to all their daughters, who will be carriers of the condition.\n- Males cannot pass the mutated gene to their sons, who will inherit their father's Y chromosome instead.\n\nThese characteristics are consistently explained in all the provided solutions, making (D) the correct answer."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

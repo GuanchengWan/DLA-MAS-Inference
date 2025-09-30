@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat is the capital of New Zealand?\n\nChoose the correct answer from the following options:\n(A) Sydney\n(B) Wellington\n(C) Auckland\n(D) Melbourne",
+  "query_index": 11,
+  "timestamp": 1756831873.1895223,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat is the capital of New Zealand?\n\nChoose the correct answer from the following options:\n(A) Sydney\n(B) Wellington\n(C) Auckland\n(D) Melbourne"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is:\n\n(B) Wellington\n\nWellington is the capital city of New Zealand, located at the southern end of the North Island."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (B) Wellington."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(B) Wellington\n\nWellington is the capital city of New Zealand."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (B) Wellington."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (B) Wellington."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "To determine the correct answer, we will analyze each solution:\n\nSolution 1: The correct answer is (B) Wellington. \nThis solution is correct as it states that Wellington is the capital city of New Zealand.\n\nSolution 2: The correct answer is (B) Wellington.\nThis solution is also correct, as it confirms that Wellington is the correct answer.\n\nSolution 3: The correct answer is (B) Wellington.\nThis solution is correct, as it again confirms that Wellington is the capital city of New Zealand.\n\nSolution 4: The correct answer is (B) Wellington.\nThis solution is correct, as it repeats the correct answer.\n\nSolution 5: The correct answer is (B) Wellington.\nThis solution is correct, as it also confirms the correct answer.\n\nGiven that all solutions agree on the correct answer, the final answer is:\n\n(B) Wellington.\n\nTherefore, the capital of New Zealand is Wellington."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

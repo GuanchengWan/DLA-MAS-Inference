@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nHistorical materialism is founded on the ideas and philosophies of which theorists?\n\nChoose the correct answer from the following options:\n(A) Barry Buzan and Ole Waever\n(B) Kenneth Waltz and Hans Morgenthau\n(C) Karl Marx and Friedrich Engels\n(D) Adam Smith and Karl Marx",
+  "query_index": 49,
+  "timestamp": 1756839391.4299946,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nHistorical materialism is founded on the ideas and philosophies of which theorists?\n\nChoose the correct answer from the following options:\n(A) Barry Buzan and Ole Waever\n(B) Kenneth Waltz and Hans Morgenthau\n(C) Karl Marx and Friedrich Engels\n(D) Adam Smith and Karl Marx"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (C) Karl Marx and Friedrich Engels.\n\nHistorical materialism is a method of understanding and analyzing human history based on the premise that the material conditions of society—such as the means of production and relations of production—are the primary determinants of social, political, and cultural phenomena. This theory was developed primarily by Karl Marx and Friedrich Engels in the 19th century."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is:\n\n(C) Karl Marx and Friedrich Engels\n\nHistorical materialism is a theoretical framework that was primarily developed by Karl Marx and Friedrich Engels in the 19th century. It focuses on the role of material conditions in shaping human history and social structures."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is:\n\n(C) Karl Marx and Friedrich Engels\n\nHistorical materialism is a socio-economic theory primarily developed by Karl Marx and Friedrich Engels. It posits that material conditions—such as the availability of resources and modes of production—are the primary factors in human history and social development."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is:\n\n(C) Karl Marx and Friedrich Engels\n\nHistorical materialism is a method of analyzing human societies and their development based on the premise that the material conditions of society—such as the mode of production and economic infrastructure—are the primary determinants of social, political, and cultural phenomena. This theory was developed primarily by Karl Marx and Friedrich Engels in the 19th century."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (C) Karl Marx and Friedrich Engels.\n\nHistorical materialism is a theoretical framework that was primarily developed by Karl Marx and Friedrich Engels in the 19th century. It focuses on the role of material conditions in shaping human history and social change. The other options are related to different schools of thought in international relations theory:\n\n- (A) Barry Buzan and Ole Waever are associated with constructivism in security studies.\n- (B) Kenneth Waltz and Hans Morgenthau are influential figures in realism in international relations.\n- (D) Adam Smith is known for his contributions to classical economics, not historical materialism."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "The correct answer is (C) Karl Marx and Friedrich Engels.\n\nHistorical materialism is a theoretical framework that was primarily developed by Karl Marx and Friedrich Engels in the 19th century. This theory focuses on the role of material conditions—such as the means of production and economic infrastructure—in shaping human history and social structures. The other options are related to different schools of thought:\n\n- (A) Barry Buzan and Ole Waever are associated with constructivism in security studies.\n- (B) Kenneth Waltz and Hans Morgenthau are influential figures in realism in international relations.\n- (D) Adam Smith is known for his contributions to classical economics, not historical materialism.\n\nTherefore, the correct choice is (C) Karl Marx and Friedrich Engels."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

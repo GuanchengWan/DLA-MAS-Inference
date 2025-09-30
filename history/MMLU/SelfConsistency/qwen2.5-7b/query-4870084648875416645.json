@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nIn all of her relationships Helen is typically uncomfortable feeling close to another person or having that person feel close to her. According to attachment theory Helen would best be described as:\n\nChoose the correct answer from the following options:\n(A) a secure lover\n(B) an avoidant lover\n(C) an anxious-ambivalent lover\n(D) a passionate lover",
+  "query_index": 384,
+  "timestamp": 1756840144.0870886,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nIn all of her relationships Helen is typically uncomfortable feeling close to another person or having that person feel close to her. According to attachment theory Helen would best be described as:\n\nChoose the correct answer from the following options:\n(A) a secure lover\n(B) an avoidant lover\n(C) an anxious-ambivalent lover\n(D) a passionate lover"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "According to attachment theory, Helen's discomfort with feeling close to others or having them feel close to her would best describe her as:\n\n(B) an avoidant lover\n\nThis description aligns with someone who has an avoidant attachment style in relationships, where they tend to prefer less intimacy and may feel uncomfortable with dependency or closeness."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "According to attachment theory, Helen's discomfort with feeling close to others or having them feel close to her would best be described as:\n\n(B) an avoidant lover\n\nThis indicates that Helen likely has an avoidant attachment style in her relationships, characterized by a tendency to minimize emotional intimacy and distance oneself from close relationships."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "According to attachment theory, Helen's discomfort with feeling close to others and having them feel close to her would best be described as:\n\n(B) an avoidant lover\n\nThis indicates that Helen likely has an avoidant attachment style in her relationships, characterized by a tendency to minimize emotional intimacy and avoid getting too close to others."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "According to attachment theory, Helen's discomfort with feeling close to others and having them feel close to her would best be described as:\n\n(B) an avoidant lover\n\nThis indicates that Helen likely has an avoidant attachment style in her relationships, characterized by a tendency to minimize emotional intimacy and distance oneself from close relationships."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "According to attachment theory, Helen's discomfort with feeling close to others or having them feel close to her would best be described as:\n\n(B) an avoidant lover\n\nThis description aligns with someone who has an avoidant attachment style, which is characterized by a tendency to minimize emotional intimacy in relationships and to prefer independence and self-sufficiency."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After carefully reviewing the provided solutions, all of them correctly identify that Helen's discomfort with feeling close to others or having them feel close to her aligns with an avoidant attachment style. Therefore, the correct answer is:\n\n(B) an avoidant lover\n\nThis choice accurately reflects Helen's tendency to prefer less intimacy and to feel uncomfortable with dependency or closeness, which are key characteristics of an avoidant attachment style in relationships."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}

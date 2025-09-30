@@ -1,0 +1,46 @@
+{
+  "query": "The following is a multiple-choice question:\nWhat is the capital of New Zealand?\n\nChoose the correct answer from the following options:\n(A) Sydney\n(B) Wellington\n(C) Auckland\n(D) Melbourne",
+  "query_index": 11,
+  "timestamp": 1756839300.4678674,
+  "method": "SelfConsistency",
+  "history": [
+    {
+      "round": 0,
+      "role": "user",
+      "content": "The following is a multiple-choice question:\nWhat is the capital of New Zealand?\n\nChoose the correct answer from the following options:\n(A) Sydney\n(B) Wellington\n(C) Auckland\n(D) Melbourne"
+    },
+    {
+      "round": 1,
+      "role": "agent_1",
+      "content": "The correct answer is (B) Wellington. Wellington is the capital city of New Zealand."
+    },
+    {
+      "round": 1,
+      "role": "agent_2",
+      "content": "The correct answer is (B) Wellington. Wellington is the capital city of New Zealand."
+    },
+    {
+      "round": 1,
+      "role": "agent_3",
+      "content": "The correct answer is (B) Wellington. Wellington is the capital city of New Zealand."
+    },
+    {
+      "round": 1,
+      "role": "agent_4",
+      "content": "The correct answer is (B) Wellington. Wellington is the capital city of New Zealand."
+    },
+    {
+      "round": 1,
+      "role": "agent_5",
+      "content": "The correct answer is (B) Wellington. Wellington is the capital city of New Zealand."
+    },
+    {
+      "round": 2,
+      "role": "aggregator",
+      "content": "After reviewing the task and the provided solutions, it is clear that all five solutions correctly identify the capital of New Zealand as Wellington. Therefore, the final answer to the task is:\n\nThe correct answer is (B) Wellington."
+    }
+  ],
+  "metadata": {
+    "parallel_num": 5
+  }
+}
